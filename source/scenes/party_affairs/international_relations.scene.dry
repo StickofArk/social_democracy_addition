@@ -5,64 +5,55 @@ tags: party_affairs
 view-if: international_relations_timer <= 0
 on-arrival: month_actions += 1; international_relations_timer += 12;
 card-image: img/international.jpg
-max-visits: 4
+max-visits: 6
 #subtitle: Building ties with our fraternal socialist parties.
 
-At the Labor and Socialist International, we can forge contacts with our fraternal socialist parties in Europe and across the world.
+At the Labor and Socialist International, we can forge contacts with our fraternal socialist parties across the world. Oh who are we kidding, we're the only member left that hasn't fallen. Who should we support?
 
-- @fr_uk: Build relationships with the French SFIO and British Labour Party to move their governments in Germany's favor.
-- @austria: Learn organization and street fighting from the Austrian SDAPÖ.
-- @scandi: Learn the path of economics and reform from the Scandinavian social democrats.
-- @comintern: Forget the second international - embed a spy in the Comintern's conference.
-- @america: Contact the Socialist party of America.
-- @return: We do not need international contacts at the moment.
+- @antarctica: Aid the Antarctican outpost against the accelerated colonists.
+- @china: Steal technology from the Neo-Han Dynasty.
+- @acc: Forget the second international - embed a spy in the accelerationist conference.
+- @america: Contact the Democratic Socialists of America still in hiding.
+- @return: What's the point of contacting them if we're all gonna die?!
 - @easy_discard
 - @cancel_advisor_action
 
-@fr_uk
-subtitle: -1 resources
-choose-if: resources >= 1
-unavailable-subtitle: Not enough resources.
-on-arrival: resources -= 1; west_relation += 1; reformist_strength += 5; pacifism += 1; moderate_plan_support += 1
-
-The socialists of France and Britain can influence their governments to be friendlier towards Germany. Hopefully they will reduce our reparations burden.
-
-@austria
-subtitle: -1 resources [? if austrian_parliament_seen and not austrian_civil_war_seen: - We will also help the Austrians oppose their dictatorship. ?]
+@antarctica
+subtitle: -1 resources [? if austrian_parliament_seen and not austrian_civil_war_seen: - We will also help the Antarcticans oppose the accelerationists. ?]
 choose-if: resources >= 1
 unavailable-subtitle: Not enough resources.
 audio: shuffle music/communist/workers_of_vienna_normalized.mp3
-on-arrival: left_strength += 5; radicalization += 1; rb_militancy += 0.03; resources -= 1; austria_relation += 1; sdapo_strength += 1 if austrian_parliament_seen = 1
+on-arrival: girondins_strength += 5; girondins_dissent -= 3; += 1; vc_militancy += 0.03; resources -= 1
 
-Our Reichsbanner can learn much in paramilitary organization and training from the Austrian Republikanischer Schutzbund (Republican Protection Units), the paramilitary branch of the Austrian social democrats.
+Our antartic allies have given us a strange flag from the past. The girondins seem more fervent than usual.
 
 [? if austrian_parliament_seen and not austrian_civil_war_seen: We are also helping the Austrian Social Democratic Worker's Party build up their resources in preparation for a future struggle, legally and illegally. ?]
 
 
-@scandi
+@china
 subtitle: -1 resources
 choose-if: resources >= 1
 unavailable-subtitle: Not enough resources.
-on-arrival: reformist_strength += 8; wtb_support += 1; resources -= 1; moderate_plan_support += 1
+on-arrival: leftcons_strength += 4; wtb_support += 1; resources -= 1; moderate_plan_support += 1
 
-The programs of the Nordic socialists involve active government intervention in the economy. We can learn from their economic strategies, and how they moved beyond their working-class base to attract a broader set of constituents.
+We steal a piece of technology. Unfortunately, it appears to be useless for us. The leftcons however, argue it's a prized relic.
 
-@comintern
+@acc
 subtitle: -1 resources
 choose-if: resources >= 1
 unavailable-subtitle: Not enough resources.
-on-arrival: resources -= 1; kpd_relation += 5*(1-dissent); communist_coalition += 1 if comintern_seen == 0; comintern_seen += 1
+on-arrival: resources -= 1; left_relation += 5*(1-dissent); communist_coalition += 1 if comintern_seen == 0; comintern_seen += 1
 
-The Stalinists of the KPD insists on calling us "social fascists", suggesting that we social democrats are as bad or worse than actual fascists. Needless to say, this is not good for our relationship with the Communists. By observing the Comintern, we can better understand the KPD, enabling us to potentially improve relations, or counter the KPD if it may come to that.
+The hyper-left of the accelerationist faction insists on calling us "social fascists", partly because of the group they were based on, and mostly because they find it funny. Needless to say, this is not good for our morale with the left. By observing the accelerationists, we can better understand their reactionary methods, enabling us to counter them if their strength grows too large.
 
 @america
 subtitle: -1 resources
 choose-if: resources >= 1
 unavailable-subtitle: Not enough resources.
-on-arrival: resources -= 1
+on-arrival: resources -= 1; accelerationism -= 10
 
-The Socialist Party of America is tiny and has limited support. There is not much we can do for them, and conversely, not much they can do for us.
+The DSA is tiny and has limited support due to us being the only ones supporting them. Luckily, our efforts have not gone unnoticed, as their sabotage has weakened the accelerationists grip on our populace.
 
-@reduce
+@return
 
-We do not need the international contacts at the moment.
+This is hopeless, let's just pick something else.
