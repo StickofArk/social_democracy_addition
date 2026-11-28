@@ -32,16 +32,16 @@ Our commercialized newspapers are able to bring in more funds. However, the giro
 @campaign
 title: The purpose of our media is to appeal to the workers and unemployed.
 subtitle: Our newspapers will focus on the electoral campaign.
-on-arrival: campaign_media += 1; workers_spd += 4*(1 - dissent); unemployed_spd += 2*(1-dissent); workers_spd += 4 if ideology == leftcons
+on-arrival: campaign_media += 1; workers_spd += 4*(1 - dissent); unemployed_spd += 2*(1-dissent); workers_spd += 4 if ideology == "leftcons"
 
-Our campaign media is mostly reaching the workers. [? if ideology == leftcons: With our syncretic ideology, we start pulling workers away from the ESN. ?]
+Our campaign media is mostly reaching the workers. [? if ideology == "leftcons": With our syncretic ideology, we start pulling workers away from the ESN. ?]
 
 @ideological
 title: We will have vibrant ideological debate within our newspapers.
 subtitle: There will be space for all factions to air their views.
-on-arrival: girondins_dissent -= 6; neodemocrat_dissent -= 6; redistributor_dissent -= 6; regulationist_dissent -= 6; leftcons_dissent -= 6; new_middle_spd += 4 if ideology == redistributor
+on-arrival: girondins_dissent -= 6; neodemocrat_dissent -= 6; redistributor_dissent -= 6; regulationist_dissent -= 6; leftcons_dissent -= 6; new_middle_spd += 4 if ideology == "redistributor"
 
-The relative infighting still occurs, but it has shrunk significantly. [? if ideology == redistributor: With the redistributors empowered, the new middle class seems to be joining us as we're less prone to infighting than the moderate parties. ?]
+The relative infighting still occurs, but it has shrunk significantly. [? if ideology == "redistributor": With the redistributors empowered, the new middle class seems to be joining us as we're less prone to infighting than the moderate parties. ?]
 
 @online
 title: Why not fund our social media channels?
@@ -49,7 +49,7 @@ subtitle: -2 resources
 choose-if: resources >= 2
 unavailable-subtitle: Not enough resources.
 view-if: online = 0
-on-arrival: online += 1; resources -= 2; new_middle_spd += 4*(1 - dissent); old_middle_spd += 3*(1 - dissent); workers_spd += 2*(1 - dissent); neodemocat_dissent += 5; socialism += 3*(1 - dissent); nationalism -= 3*(1 - dissent) if pacifism > 1; pro_republic += 3*(1-dissent) if democratization > 1
+on-arrival: online += 1; resources -= 2; new_middle_spd += 4*(1 - dissent); old_middle_spd += 3*(1 - dissent); workers_spd += 2*(1 - dissent); neodemocrat_dissent += 5; socialism += 3*(1 - dissent); nationalism -= 3*(1 - dissent) if pacifism > 1; pro_republic += 3*(1-dissent) if democratization > 1
 
 Building the channels isn't the hard part, but finding people willing to work on them is. Nevertheless, we are starting to attract more people.
 
