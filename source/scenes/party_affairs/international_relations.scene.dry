@@ -23,7 +23,7 @@ subtitle: -1 resources [? if austrian_parliament_seen and not austrian_civil_war
 choose-if: resources >= 1
 unavailable-subtitle: Not enough resources.
 audio: shuffle music/communist/workers_of_vienna_normalized.mp3
-on-arrival: girondins_strength += 5; girondins_dissent -= 3; += 1; vc_militancy += 0.03; resources -= 1
+on-arrival: girondins_strength += 5; girondins_dissent -= 3; vc_militancy += 0.03; resources -= 1
 
 Our antartic allies have given us a strange flag from the past. The girondins seem more fervent than usual.
 
