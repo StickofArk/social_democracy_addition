@@ -10,7 +10,7 @@ Herein contains relevant information about the government and politics of the Ge
 @menu
 
 - @government: Europe's system of government
-- @weimar_timeline: Timeline of the Weimar Republic before 1928
+- @weimar_timeline: Timeline of Europa before 2068
 - @curr_gov: Current government details
 - @demographics: Demographics
 - @parties: Parties
@@ -54,7 +54,7 @@ go-to: menu
 
 **2063**: The "Hyperwar" occurs, Europa's government is put to the test as hordes of accelerationists from all around the world attempts to "purge" Europa from the physical earth.
 
-**2064**: Parliamentary elections are held in June, the latter leading to the bourgeois-right governments that last until 2068. [UNKNOWN] is released from prison. An agreement is made with the accelerationist nations, in exchange for allowing the accelerationist party to be legalized. 
+**2064**: Parliamentary elections are held in June, the latter leading to the bourgeois-right governments that last until 2068. "UNKNOWN" is released from prison. An agreement is made with the accelerationist nations, in exchange for allowing the accelerationist party to be legalized. 
 
 **2065**: The Great flood occurs. All of the icecaps melt, leading to nearly all coastal areas submerged, with Denmark and the Netherlands no longer existing. 
 
@@ -75,17 +75,17 @@ Reichstag composition:
 SPD: [+ spd_r +]%
 [? if sapd_formed and sapd_r > 0: SAPD: [+ sapd_r +]% ?]
 # 1928: 15, 1930: 15, 1932: 
-Z + BVP: [+ z_r +]%
+Z + BVP: [+ epp_r +]%
 # 1928: 10, 1930: 13
-KPD: [+ kpd_r +]%
+KPD: [+ left_r +]%
 # 1928: 5, 1930: 4 (as DstP)
-[+ ddp_name +]: [+ ddp_r +]%
+[+ ddp_name +]: [+ green_r +]%
 # 1928: 9, 1930: 5
-DVP: [+ dvp_r +]%
+DVP: [+ renew_r +]%
 # 1928: 14, 1930: 7
-DNVP: [+ dnvp_r +]%
+DNVP: [+ esn_r +]%
 # 1928: 3, 1930: 18
-NSDAP: [+ nsdap_r +]%
+NSDAP: [+ acc_r +]%
 # 1928: 9, 1930: 10
 Others: [+ other_r +]%
 
@@ -123,13 +123,13 @@ go-to: menu
 
 **Demographic Groups**
 
-**Working Class**: The urban working class - blue-collar workers in factories, workshops, mines, and the like. Most are socialist, supporting either the S&D or the Left. They make up 40-50% of the population.
+**Working Class**: The urban working class - blue-collar workers in factories, workshops, mines, and the like. Most are social democrat, supporting either the S&D or the Left. They make up 28% of the population.
 
-**Old Mittelstand**: The old middle class consists of independent artisans, shopkeepers, and small-time businesspeople. They tend to be conservative and are the strongest base for the far right. 10-15% of the population.
+**Old Mittelstand**: The old middle class consists of independent artisans, shopkeepers, and small-time businesspeople. They tend to be conservative and are the strongest base for the far right. 13% of the population.
 
-**New Mittelstand**: The new middle class consists of white-collar workers and government employees. This is the base of liberalism. 10-15% of the population.
+**New Mittelstand**: The new middle class consists of white-collar workers and government employees. This is the base of liberalism. 34% of the population.
 
-**Rural**: Small and large farmers and independent rural workers. Protestant farmers often support the ESN. 20-30% of the population.
+**Rural**: Small and large farmers and independent rural workers. Protestant farmers often support the ESN. 25% of the population.
 
 **Christians** are the largest religious minority, at about 30% of the population. They disproportionately support the EPP.
 
@@ -167,39 +167,39 @@ SPD: [+ spd_votes +]%
 [? if sapd_formed: SAPD: [+ sapd_votes +]% ?]
 
 # 1928: 15, 1930: 15, 1932: 
-Z + BVP: [+ z_votes +]%
+Z + BVP: [+ epp_votes +]%
 
 # 1928: 10, 1930: 13
-KPD: [+ kpd_votes +]%
+KPD: [+ left_votes +]%
 
 # 1928: 5, 1930: 4 (as DstP)
-[+ ddp_name +]: [+ ddp_votes +]%
+[+ ddp_name +]: [+ green_votes +]%
 
 # 1928: 9, 1930: 5
-DVP: [+ dvp_votes +]%
+DVP: [+ renew_votes +]%
 
 # 1928: 14, 1930: 7
-DNVP: [+ dnvp_votes +]%
+DNVP: [+ esn_votes +]%
 
 # 1928: 3, 1930: 18
-NSDAP: [+ nsdap_votes +]%
+NSDAP: [+ acc_votes +]%
 
 # 1928: 9, 1930: 10
 Others: [+ other_votes +]%
 
 **Detailed results for each demographic**
 
-Workers: SPD: [+ workers_spd_display +]%, Z: [+ workers_z_display +]%, KPD: [+ workers_kpd_display +]%, [+ ddp_name +]: [+ workers_ddp_display +]%, DVP: [+ workers_dvp_display +]%; DNVP: [+ workers_dnvp_display +]%, NSDAP: [+ workers_nsdap_display +]%, Others: [+ workers_other_display +]% [? if sapd_formed: SAPD: [+ workers_sapd_display +]% ?]
+Workers: S&D: [+ workers_spd_display +]%, EPP: [+ workers_epp_display +]%, Left: [+ workers_left_display +]%, [+ ddp_name +]: [+ workers_green_display +]%, DVP: [+ workers_dvp_display +]%; DNVP: [+ workers_esn_display +]%, NSDAP: [+ workers_acc_display +]%, Others: [+ workers_other_display +]% [? if sapd_formed: SAPD: [+ workers_sapd_display +]% ?]
 
-New Middle Class: SPD: [+ new_middle_spd_display +]%, Z: [+ new_middle_z_display +]%, KPD: [+ new_middle_kpd_display +]%, [+ ddp_name +]: [+ new_middle_ddp_display +]%, DVP: [+ new_middle_dvp_display +]%; DNVP: [+ new_middle_dnvp_display +]%, NSDAP: [+ new_middle_nsdap_display +]%, Others: [+ new_middle_other_display +]% [? if sapd_formed: SAPD: [+ new_middle_sapd_display +]% ?]
+New Middle Class: S&D: [+ new_middle_spd_display +]%, EPP: [+ new_middle_epp_display +]%, KPD: [+ new_middle_left_display +]%, [+ ddp_name +]: [+ new_middle_green_display +]%, DVP: [+ new_middle_dvp_display +]%; DNVP: [+ new_middle_esn_display +]%, NSDAP: [+ new_middle_acc_display +]%, Others: [+ new_middle_other_display +]% [? if sapd_formed: SAPD: [+ new_middle_sapd_display +]% ?]
 
-Old Middle Class: SPD: [+ old_middle_spd_display +]%, Z: [+ old_middle_z_display +]%, KPD: [+ old_middle_kpd_display +]%, [+ ddp_name +]: [+ old_middle_ddp_display +]%, DVP: [+ old_middle_dvp_display +]%; DNVP: [+ old_middle_dnvp_display +]%, NSDAP: [+ old_middle_nsdap_display +]%, Others: [+ old_middle_other_display +]% [? if sapd_formed: SAPD: [+ old_middle_sapd_display +]% ?]
+Old Middle Class: S&: [+ old_middle_spd_display +]%, EPP: [+ old_middle_epp_display +]%, KPD: [+ old_middle_left_display +]%, [+ ddp_name +]: [+ old_middle_green_display +]%, DVP: [+ old_middle_dvp_display +]%; DNVP: [+ old_middle_esn_display +]%, NSDAP: [+ old_middle_acc_display +]%, Others: [+ old_middle_other_display +]% [? if sapd_formed: SAPD: [+ old_middle_sapd_display +]% ?]
 
-Rural: SPD: [+ rural_spd_display +]%, Z: [+ rural_z_display +]%, KPD: [+ rural_kpd_display +]%, [+ ddp_name +]: [+ rural_ddp_display +]%, DVP: [+ rural_dvp_display +]%; DNVP: [+ rural_dnvp_display +]%, NSDAP: [+ rural_nsdap_display +]%, Others: [+ rural_other_display +]% [? if sapd_formed: SAPD: [+ rural_sapd_display +]% ?]
+Rural: S&D: [+ rural_spd_display +]%, EPP: [+ rural_epp_display +]%, KPD: [+ rural_left_display +]%, [+ ddp_name +]: [+ rural_green_display +]%, DVP: [+ rural_dvp_display +]%; DNVP: [+ rural_esn_display +]%, NSDAP: [+ rural_acc_display +]%, Others: [+ rural_other_display +]% [? if sapd_formed: SAPD: [+ rural_sapd_display +]% ?]
 
-Unemployed: SPD: [+ unemployed_spd_display +]%, Z: [+ unemployed_z_display +]%, KPD: [+ unemployed_kpd_display +]%, [+ ddp_name +]: [+ unemployed_ddp_display +]%, DVP: [+ unemployed_dvp_display +]%; DNVP: [+ unemployed_dnvp_display +]%, NSDAP: [+ unemployed_nsdap_display +]%, Others: [+ unemployed_other_display +]% [? if sapd_formed: SAPD: [+ unemployed_sapd_display +]% ?]
+Unemployed: S&D: [+ unemployed_spd_display +]%, EPP: [+ unemployed_epp_display +]%, KPD: [+ unemployed_left_display +]%, [+ ddp_name +]: [+ unemployed_green_display +]%, DVP: [+ unemployed_dvp_display +]%; DNVP: [+ unemployed_esn_display +]%, NSDAP: [+ unemployed_acc_display +]%, Others: [+ unemployed_other_display +]% [? if sapd_formed: SAPD: [+ unemployed_sapd_display +]% ?]
 
-Catholics: SPD: [+ catholics_spd_display +]%, Z: [+ catholics_z_display +]%, KPD: [+ catholics_kpd_display +]%, [+ ddp_name +]: [+ catholics_ddp_display +]%, DVP: [+ catholics_dvp_display +]%; DNVP: [+ catholics_dnvp_display +]%, NSDAP: [+ catholics_nsdap_display +]%, Others: [+ catholics_other_display +]% [? if sapd_formed: SAPD: [+ catholics_sapd_display +]% ?]
+Catholics: S&D: [+ catholics_spd_display +]%, EPP: [+ catholics_epp_display +]%, KPD: [+ catholics_left_display +]%, [+ ddp_name +]: [+ catholics_green_display +]%, DVP: [+ catholics_dvp_display +]%; DNVP: [+ catholics_esn_display +]%, NSDAP: [+ catholics_acc_display +]%, Others: [+ catholics_other_display +]% [? if sapd_formed: SAPD: [+ catholics_sapd_display +]% ?]
 
 @parties
 go-to: menu
@@ -245,39 +245,39 @@ go-to: menu
 
 **Paramilitary groups:**
 
-**Reichsbanner Schwarz-Rot-Gold**: The Reichsbanner is an organization affiliated with all of the democratic parties - the SPD, Z, and DDP, but primarily with the SPD. Historically, this has been an unarmed organization.
+**Popular Front**: The Popular Front is a popular organization for defending democracy, mostly affiliated with the Progressive Alliance of Socialists and Democrats. While it has been unarmed before, the acclerated have forced militarization upon us.
 
-Strength: [+ rb_strength +] thousand
+Strength: [+ pf_strength +] thousand
 
-Militarization: [+ rb_militancy : militancy +]
+Militarization: [+ pf_militancy : militancy +]
 
-**Rotfrontkämpferbund (RFB)**: The "Red Front Fighter's League" is associated with the KPD.
+**Vanguard Corps (VC)**: The VC (Vanguard Corps) is a communist group associated with the Left, who position themselves as keeping us in check.
 
-Strength: [+ rfb_strength +] thousand
+Strength: [+ vc_strength +] thousand
 
-Militarization: [+ rfb_militancy : militancy +]
+Militarization: [+ vc_militancy : militancy +]
 
-**Der Stahlhelm**: A right-wing nationalist organization of primarily Great War veterans, descended from the *Freikorps* that emerged after the war. Associated with the DNVP.
+**Restoration League**: The Restoration League is a far-right organization of war veterans associated with the ESN. They are isolationists, mostly due to their shame of not fighting the accelerationists before the hyperwar.
 
-Strength: [+ sh_strength +] thousand
+Strength: [+ rl_strength +] thousand
 
-Militarization: [+ sh_militancy : militancy +]
+Militarization: [+ rl_militancy : militancy +]
 
-**Sturmabteilung (SA)**: This is the nazi paramilitary group.
+**Court of the Seven Princes (CSP)**: This is the accelerationist paramilitary group. They currently wield wooden weapons, though if they get too powerful, things will change for the worse.
 
-Strength: [+ sa_strength +] thousand
+Strength: [+ csp_strength +] thousand
 
-Militarization: [+ sa_militancy : militancy +]
+Militarization: [+ csp_militancy : militancy +]
 
 **Official military/paramilitary groups:**
 
-**Reichswehr**: [+ reichswehr_strength +] thousand troops. This is Germany's military.
+**Army**: [+ army_strength +] thousand troops. This is Europa's military.
 
-Loyalty: [+ reichswehr_loyalty : loyalty +]
+Loyalty: [+ army_loyalty : loyalty +]
 
-**Prussian police**: [+ prussian_police_strength +] thousand members.
+**European police**: [+ european_police_strength +] thousand members.
 
-Loyalty: [+ prussian_police_loyalty : loyalty +]
+Loyalty: [+ european_police_loyalty : loyalty +]
 
 
 
@@ -288,37 +288,45 @@ go-to: neorevisionists if neorevisionism > 0; menu if neorevisionism <= 0
 
 Overall dissent: [+ dissent_percent : dissent +]
 
-**Left**
+**Girondins**
 
-Many leftists are former members of the USPD (the left-wing, anti-war Independent Social Democratic Party), or are young radicals. Many are interested in closer cooperation with the KPD, and some support extraparliamentary action.
+Many Girondins were former members of the SJALL faction of the European Unity Coalition (the left-wing, pro-war "Society of the Jacobins, Friends of Freedom and Equality"), or are young radicals. Many are interested in closer cooperation with the Left, wish to centralize the party, and are nuanced in extraparliamentary action.
 
-Strength: [+ left_strength : strength +]
+Strength: [+ girondins_strength : strength +]
 
-Dissent: [+ left_dissent : dissent +]
+Dissent: [+ girondins_dissent : dissent +]
 
-**Centrists**
+**Neodemocrats**
 
-Centrists in the SPD are followers of the doctrine of orthodox Marxism as expounded by Karl Kautsky and later Rudolf Hilferding. They seek a middle course between reform and revolution, while defending the democratic state.
+Neodemocrats in the S&D are fervent supporters of democracy, who believe it must be further improved upon in the economic sphere. Unlike the girondins, they prefer reform as their solution, and are willing to integrate other parties.
 
-Strength: [+ center_strength : strength +]
+Strength: [+ neodemocrat_strength : strength +]
 
-Dissent: [+ center_dissent : dissent +]
+Dissent: [+ neodemocrat_dissent : dissent +]
 
-**Labor**
+**Redistributor**
 
-Many SPD members are also part of the ADGB, the federation of free trade unions. Their goal is economic reform and benefits for organized workers.
+Many S&D members believe in redistributing wealth for the sake of protecting people's welfare, and some wish to go beyond progressive taxation. Their goal is to deplete the elite while building benefits for the average person. 
 
-Strength: [+ labor_strength : strength +]
+Strength: [+ redistributor_strength : strength +]
 
-Dissent: [+ labor_dissent : dissent +]
+Dissent: [+ redistributor_dissent : dissent +]
 
-**Reformists**
+**Regulationists**
 
-Reformists are pragmatic participants in government, and seek to expand the welfare state and defend democracy against the far right and left. [? if spd_prussia : They are dominant in the state government of Prussia. ?]
+Regulationists are moderates in government, and seek to humanize capitalism to rein in it's destructive impulses. They have overlap with the social-liberal greens.
 
-Strength: [+ reformist_strength : strength +]
+Strength: [+ regulationist_strength : strength +]
 
-Dissent: [+ reformist_dissent : dissent +]
+Dissent: [+ regulationist_dissent : dissent +]
+
+**Left-Conservatives**
+
+The Left Conservatives are syncretic social democrats who believe in a mish-mash of policies. While most of the party tolerates them due to their high vote share, they have been able to calm the extremist parties and helped moderate the end of the hyperwar.
+
+Strength: [+ leftcons_strength : strength +]
+
+Dissent: [+ leftcons_dissent : dissent +]
 
 @neorevisionists
 go-to: menu
@@ -456,25 +464,21 @@ if (d3 && window) {
 {!<svg id="reichstag" style="width: 500px; height: 250px;"> </svg>!}
 
 {!<table>!}
-{!<tr><td><div class="box" style='background-color:#E3000F; outline: 2px; outline-style: solid;'> </div></td><td>!} **SPD:** {!</td><td>!} **[+ spd_r +]%** {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#E3000F; outline: 2px; outline-style: solid;'> </div></td><td>!} **S&D:** {!</td><td>!} **[+ spd_r +]%** {!</td></tr>!}
 
 [? if sapd_formed : {!<tr><td><div class="box" style='background-color:#C40000'> </div></td> <td> !}SAPD: {!</td><td>!} [+ sapd_r +]% {!</td></tr>!} ?]
 
-{!<tr><td><div class="box" style='background-color:#8B0000'> </div></td> <td>!}KPD: {!</td><td>!} [+ kpd_r +]% {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#8B0000'> </div></td> <td>!} Left: {!</td><td>!} [+ left_r +]% {!</td></tr>!}
 
-{!<tr><td><div class="box" style='background-color:#DCCA4A'> </div></td><td>!} [+ ddp_name +]: {!</td><td>!} [+ ddp_r +]% {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#DCCA4A'> </div></td><td>!} Greens: {!</td><td>!} [+ ddp_r +]% {!</td></tr>!}
 
-{!<tr><td><div class="box" style='background-color:#000'> </div></td><td>!} Z: {!</td><td>!} [+ z_minus_bvp_r +]% {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#000'> </div></td><td>!} EPP: {!</td><td>!} [+ epp_r +]% {!</td></tr>!}
 
-{!<tr><td><div class="box" style='background-color:#69A2BE'> </div></td><td>!} BVP: {!</td><td>!} 3% {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#D5AC27'> </div></td><td>!} Renew: {!</td><td>!} [+ renew_r +]% {!</td></tr>!}
 
-{!<tr><td><div class="box" style='background-color:#D5AC27'> </div></td><td>!} DVP: {!</td><td>!} [+ dvp_r +]% {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#3f7bc1'> </div></td><td>!} ESN: {!</td><td>!} [+ esn_r +]% {!</td></tr>!}
 
-{!<tr><td><div class="box" style='background-color:#a0a0a0'> </div></td><td>!} Other parties: {!</td><td>!} [+ other_r +] % {!</td></tr>!}
-
-{!<tr><td><div class="box" style='background-color:#3f7bc1'> </div></td><td>!} DNVP: {!</td><td>!} [+ dnvp_r +]% {!</td></tr>!}
-
-{!<tr><td><div class="box" style='background-color:#954B00'> </div></td><td>!} NSDAP: {!</td><td>!} [+ nsdap_r +]% {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#954B00'> </div></td><td>!} ACC: {!</td><td>!} [+ acc_r +]% {!</td></tr>!}
 {!</table>!}
 
 = Election history
