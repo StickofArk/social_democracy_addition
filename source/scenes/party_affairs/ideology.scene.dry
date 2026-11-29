@@ -5,12 +5,12 @@ tags: party_affairs
 view-if: ideology_timer = 0
 on-arrival: month_actions += 1; old_ideology = ideology; ideology_timer = 18
 card-image: img/arbeiterbew.jpg
-max-visits: 3
+max-visits: 1
 #subtitle: Setting the party's ideological direction.
 
 = Questions of Ideology
 
-The S&D is torn between many different ideological currents. Who shall we favor for now?
+The S&D is torn between many different ideological currents. Who shall we favor for now? We only have 1 chance to pick our course.
 
 [? if ideology != 0 : We have previously chosen a [+ ideology +] ideology. Changing it will have consequences. ?]
 
@@ -28,7 +28,7 @@ if (Q.ideology && Q.ideology != "girondins") {
 }
 !}
 go-to: changed if changed = 1
-on-departure: ideology = "girondins"; girondins_strength += 10; communist_coalition += 1; girondins_dissent -= 5; epp_relation -= 3; renew_relation -= 5; nationalization_support += 1; left_relation += 5
+on-departure: ideology = "girondins"; girondins_strength += 30; redistributor_strength -= 10; communist_coalition += 1; girondins_dissent -= 5; epp_relation -= 3; renew_relation -= 5; nationalization_support += 1; left_relation += 5
 
 The radical left from the latin parties supports groundbreaking change, and a reconcilliation with the Left. Our party will slowly evolve into a centralist party.
 
@@ -39,7 +39,7 @@ if (Q.ideology && Q.ideology != "neodemocrat") {
 }
 !}
 go-to: changed if changed = 1
-on-departure: ideology = "neodemocrat"; neodemocrat_strength += 10; neodemocrat_dissent -= 10; girondins_dissent -= 5; epp_relation += 2; green_relations += 2; redistributor_dissent -= 1; regulationist_dissent +=5; leftcons_dissent -= 5
+on-departure: ideology = "neodemocrat"; neodemocrat_strength += 30; redistributor_strength -= 10; neodemocrat_dissent -= 10; girondins_dissent -= 5; epp_relation += 2; green_relations += 2; redistributor_dissent -= 1; regulationist_dissent +=5; leftcons_dissent -= 5
 
 The Neodemocrats, supported by the nordic parties, wishes to finally bring economic democracy onto the mainstream. Our party will slowly evolve into a bloc party.
 
@@ -50,7 +50,7 @@ if (Q.ideology && Q.ideology != "redistributor") {
 }
 !}
 go-to: changed if changed = 1
-on-departure: ideology = "redistributor"; redistributor_strength += 10; wtb_support += 1; redistributor_dissent -= 5; left_relation -= 3; green_relation += 3
+on-departure: ideology = "redistributor"; redistributor_strength += 30; wtb_support += 1; redistributor_dissent -= 5; left_relation -= 3; green_relation += 3
 
 The redistributors mostly consist of central european parties that wish to enact confiscatory taxation to fund more social services. Our party will slowly evolve into a people's party.
 
@@ -61,7 +61,7 @@ if (Q.ideology && Q.ideology != "regulationist") {
 }
 !}
 go-to: changed if changed = 1
-on-departure: ideology = "regulationist"; regulationist_strength += 10; wtb_support += 1; regulationist_dissent -= 5; left_relation -= 5; green_relation += 8; renew_relation +=8
+on-departure: ideology = "regulationist"; regulationist_strength += 30; redistributor_strength -= 10; wtb_support += 1; regulationist_dissent -= 5; left_relation -= 5; green_relation += 8; renew_relation +=8
 
 The regulationists of Ruthenia, Greece, and Novgorod wish to regulate the economy so people can live their lives without much interference. Our party will slowly evolve into a confederal party.
 
@@ -72,7 +72,7 @@ if (Q.ideology && Q.ideology != "leftcons") {
 }
 !}
 go-to: changed if changed = 1
-on-departure: ideology = "leftcons"; leftcons_strength += 10; democratization += 1; leftcons_dissent -= 5; epp_relation += 8; renew_relation += 5; left_relation -= 8; green_relation -= 3; moderate_plan_support += 1
+on-departure: ideology = "leftcons"; leftcons_strength += 30; redistributor_strength -= 10; democratization += 1; leftcons_dissent -= 5; epp_relation += 8; renew_relation += 5; left_relation -= 8; green_relation -= 3; moderate_plan_support += 1
 
 The left-conservatives in Turkiye and "Eastern Europe" prefer a syncretic style of governance, bringing a left wing economy along with a right wing society. Our party will slowly evolve into a syncretic party.
 
