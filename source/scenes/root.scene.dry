@@ -51,9 +51,9 @@ Q.factions = ['girondins', 'neodemocrat', 'redistributor', 'regulationist', 'lef
 // should this be normalized to 100%?
 Q.girondins_strength = 15;
 Q.girondins_dissent = 20;
-Q.neodemocrat_strength = 30;
+Q.neodemocrat_strength = 25;
 Q.neodemocrat_dissent = 0;
-Q.redistributor_strength = 25;
+Q.redistributor_strength = 35;
 Q.redistributor_dissent = 5;
 Q.regulationist_strength = 25;
 Q.regulationist_dissent = 5;
