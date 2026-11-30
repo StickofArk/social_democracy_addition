@@ -25,6 +25,7 @@ The results are in.
 
 @girondinsvictory  
 choose-if: girondins_strength > neodemocrat_strength and girondins_strength > redistributor_strength and girondins_strength > regulationist_strength and girondins_strength > leftcons_strength
+on-arrival: ideology = "girondins"
 
 The Girondins win! Meanwhile, the accelerationists send us a pretty obscure meme with a sentence on it. 
 - @ultraleftgirondins: We are no longer revolutionaries.
@@ -35,6 +36,7 @@ Brissot Unimpressed.
 
 @neodemocratvictory
 choose-if: neodemocrat_strength > girondins_strength and neodemocrat_strength > redistributor_strength and neodemocrat_strength > regulationist_strength and neodemocrat_strength > leftcons_strength
+on-arrival: ideology = "neodemocrat"
 
 The Neodemocrats win! A couple days later, the accelerationists send a weird.. meme. 
 
@@ -46,6 +48,7 @@ Total Lassalle Victory, Indeed!
 
 @redistributorvictory
 choose-if: redistributor_strength > girondins_strength and redistributor_strength > neodemocrat_strength and redistributor_strength > regulationist_strength and redistributor_strength > leftcons_strength
+on-arrival: ideology = "redistributor"
 
 The Redistributors win! At that exact moment, the screen behind our new leader suddenly shows a new meme.
 
@@ -57,6 +60,7 @@ The Redistributors win! At that exact moment, the screen behind our new leader s
 
 @regulationistvictory
 choose-if: regulationist_strength > girondins_strength and regulationist_strength > neodemocrat_strength and regulationist_strength > redistributor_strength and regulationist_strength > leftcons_strength
+on-arrival: ideology = "regulationist"
 
 The regulationists win! After the celebrations calmed down, a hidden speaker suddenly spew out a random piece of dialogue.
 
@@ -68,6 +72,7 @@ The regulationists win! After the celebrations calmed down, a hidden speaker sud
 
 @leftconsvictory
 choose-if: leftcons_strength > girondins_strength and leftcons_strength > neodemocrat_strength and leftcons_strength > redistributor_strength and leftcons_strength > regulationist_strength
+on-arrival: ideology = "leftcons"
 
 The left conservatives surprisingly win! After a day or two, the accelerationist leader proceeded to publish a short message about us on EuroTube, and it ended with...
 
