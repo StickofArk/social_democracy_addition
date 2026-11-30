@@ -90,7 +90,7 @@ Economic growth: [+ economic_growth_2 +]%
 
 = Internal Factions of the SPD
 
-Ideology: [+ Q.ideology +]
+Ideology: [+ ideology +]
 
 {!<span class="tooltip-text" title="The Girondins want radical republican policies and wish to reunite us with the Left.">Girondins!} strength: [+ girondins_strength : strength +], dissent: [+ girondins_dissent : dissent +]
 
