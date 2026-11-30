@@ -90,6 +90,8 @@ Economic growth: [+ economic_growth_2 +]%
 
 = Internal Factions of the SPD
 
+Ideology: [ + Q.ideology + ]
+
 {!<span class="tooltip-text" title="The Girondins want radical republican policies and wish to reunite us with the Left.">Girondins!} strength: [+ girondins_strength : strength +], dissent: [+ girondins_dissent : dissent +]
 
 {!<span class="tooltip-text" title="The Neodemocrats wish to empower economic democracy, and are inspired off of the liberals and their success at political democracy.">Neodemocrats</span>!} strength: [+ neodemocrat_strength : strength +], dissent: [+ neodemocrat_dissent : dissent +]
