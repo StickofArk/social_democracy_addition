@@ -225,7 +225,7 @@ data = data.concat([
         "seats": Math.round(Q.epp_r*10),
     },
     {
-        "id": "ESN",
+        "id": "esn",
         "legend": "ESN",
         "name": "ESN",
         "seats": Math.round(Q.esn_r*10),
