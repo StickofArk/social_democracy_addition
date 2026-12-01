@@ -626,7 +626,7 @@ this.state.disablesaves = true;
 go-to: 2068_main
 
 @2068_main
-audio: shuffle music/1930_1933/Ondrosik_-_L._V._Beethoven_Symphony_No._9_Ode_to_Joy_-_electronic_cover.mp3, music/1930_1933/01 Ondrosik - Burnout.mp3, music/1930_1933/02 Ondrosik - City lights at night.mp3, music/1930_1933/13 Ondrosik - whispered - orchestration for music box and celesta.mp3, music/1930_1933/Ondrosik - F. Chopin Waltz No. 10 b-minor Op. 69 No. 2 - electronic cover.mp3
+audio: shuffle music/1930_1933/Ondrosik_-_L._V._Beethoven_Symphony_No._9_Ode_to_Joy_-_electronic_cover.mp3 music/1930_1933/01_Ondrosik-Burnout.mp3 music/1930_1933/02-Ondrosik-City_lights_at_night.mp3 music/1930_1933/13_Ondrosik-whispered-orchestration_for_music_box_and_celesta.mp3 music/1930_1933/Ondrosik-F.Chopin_Waltz_No.10_b-minor_Op._69_No.2-electronic_cover.mp3
 new-page: true
 go-to: main if difficulty >= 0; main.main_easy if difficulty < 0
 
