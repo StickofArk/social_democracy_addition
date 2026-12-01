@@ -626,7 +626,7 @@ this.state.disablesaves = true;
 go-to: 2068_main
 
 @2068_main
-audio: shuffle music/1930_1933/Internationale-de.ogg
+audio: shuffle music/1930_1933/Internationale-de.ogg, out/html/music/1930_1933/Ode to Joy C Minor.mp3
 new-page: true
 go-to: main if difficulty >= 0; main.main_easy if difficulty < 0
 
