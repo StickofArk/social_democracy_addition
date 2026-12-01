@@ -584,9 +584,9 @@ Q.stampfer_advisor = 0; // Friedrich Stampfer
 set-bg: img/Europa_Flooded.png
 new-page: true
 
-> *"Such a general development cannot be attributed to the false tactics of any single party or to the mistakes of individual leaders. On the contrary, the conduct of individual leaders is determined largely by the sentiments of the people as a whole. It would be erroneous, however, to regard the sentiments of the moment as reflecting the natural make-up and character of the people. They are merely the consequence of the special circumstances which have brought about this profound degradation of the entire nation."*
+> *"The EU is under threat like never before. In recent years, we have witnessed the emergence of populist, Eurosceptic, xenophobic and far-right movements that are resurrecting the worst ghosts of our past. We have also seen inequality grow since the financial crisis with a Union that has been unable to meet the needs of our citizens. Globalisation, digitalisation, migration and the climate crisis are real everyday challenges that affect all of us. Those who use fear as a political tool to divide our societies exploit these challenges. The best antidote is to offer safety and security and to turn fear into positive action by providing a sound project for a better future."*
 
- - Karl Kautsky, *Hitlerism and Social Democracy*, 1934
+ - Iratxe García Pérez, *Socialists and Democrats*
 
 This is a game of an alternate possibility. While accuracy is a not a major concern, keep in mind that this is a *game*, and that any divergence from future events will neccessarily have to involve some element of make-believe. Nevertheless, please let the author know if there are any glaring mistakes.
 
@@ -634,6 +634,6 @@ go-to: main if difficulty >= 0; main.main_easy if difficulty < 0
 
 It is a cloudy time for European democracy. With accelerationism taken hold in the rest of the world, we are the last bastion of democracy. After a period of struggle, inflation is finally under control, and the economy is starting to grow after decades of regression. In foreign policy, we have reached agreements with the accelerationist powers that might lift some weights off our defense. 
 
-But, we are hopeful for the next election The right government of the EPP and ESN is unpopular, and we stand to gain. Perhaps the next government will have a democratic majority.
+But, we are hopeful for the next election. The right government of the EPP and ESN is unpopular, and we stand to gain. Perhaps the next government will have a democratic majority.
 
 
