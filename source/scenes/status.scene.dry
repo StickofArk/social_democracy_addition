@@ -38,20 +38,20 @@ Chancellor: [+ chancellor +] ([+ chancellor_party +])
 Reichstag composition:
 
 # 1928: 30, 1930: 25, 1932: 22
-{!<span class="tooltip-text" title="Socialists and Democrats">S&D</span>!}: [+ spd_r +]%
+{!<span class="tooltip-text" style="color: #e3000f" title="Socialists and Democrats">S&D</span>!}: [+ spd_r +]%
 [? if sapd_formed and sapd_r > 0: SAPD: [+ sapd_r +]% ?]
 # 1928: 15, 1930: 15, 1932: 
-{!<span class="tooltip-text" title="European People's Party">EPP</span>!}: [+ epp_r +]%
+{!<span class="tooltip-text" style="color: #e3000f" title="European People's Party">EPP</span>!}: [+ epp_r +]%
 # 1928: 10, 1930: 13
-{!<span class="tooltip-text" title="The Left">TL</span>!}: [+ left_r +]%
+{!<span class="tooltip-text" style="color: #E42728" title="The Left">TL</span>!}: [+ left_r +]%
 # 1928: 5, 1930: 4 (as DstP)
-{!<span class="tooltip-text" title="The Greens">Greens</span>!}: [+ green_r +]%
+{!<span class="tooltip-text" style="color: #57B45F" title="The Greens">Greens</span>!}: [+ green_r +]%
 # 1928: 9, 1930: 5
-{!<span class="tooltip-text" title="Renew Europe">Renew</span>!}: [+ renew_r +]%
+{!<span class="tooltip-text" style="color: #FFD700" title="Renew Europe">Renew</span>!}: [+ renew_r +]%
 # 1928: 14, 1930: 7
-{!<span class="tooltip-text" title="Europe of Soverign Nations">ESN</span>!}: [+ esn_r +]%
+{!<span class="tooltip-text" style="color: #13517E" title="Europe of Soverign Nations">ESN</span>!}: [+ esn_r +]%
 # 1928: 3, 1930: 18
-{!<span class="tooltip-text" title="Accelerationism">ACC</span>!}: [+ acc_r +]%
+{!<span class="tooltip-text" style="color: #954B00" title="Accelerationism">ACC</span>!}: [+ acc_r +]%
 # 1928: 9, 1930: 10
 
 [? if spd_in_government = 1 : Budget: [+ budget +] ?]
