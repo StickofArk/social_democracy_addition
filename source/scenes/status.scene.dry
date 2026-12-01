@@ -41,7 +41,7 @@ Reichstag composition:
 {!<span class="tooltip-text" style="color: #e3000f" title="Socialists and Democrats">S&D</span>!}: [+ spd_r +]%
 [? if sapd_formed and sapd_r > 0: SAPD: [+ sapd_r +]% ?]
 # 1928: 15, 1930: 15, 1932: 
-{!<span class="tooltip-text" style="color: #e3000f" title="European People's Party">EPP</span>!}: [+ epp_r +]%
+{!<span class="tooltip-text" style="color: #3399FF" title="European People's Party">EPP</span>!}: [+ epp_r +]%
 # 1928: 10, 1930: 13
 {!<span class="tooltip-text" style="color: #E42728" title="The Left">TL</span>!}: [+ left_r +]%
 # 1928: 5, 1930: 4 (as DstP)
