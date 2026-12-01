@@ -98,6 +98,21 @@ if (Q.dissent < 0) {
     Q.dissent = 0.95;
 }
 
+if (Q.ideology == "girondins"){
+    Q.sd_color == "#E42728";
+} else if (Q.ideology == "neodemocrat"){
+    Q.sd_color == "E3000F";
+} else if (Q.ideology == "redistributor"){
+    Q.sd_color == "FF3333";
+} else if (Q.ideology == "regulationist"){
+    Q.sd_color == "#FF2974";
+} else if (Q.ideology == "leftcons"){
+    Q.sd_color == "#A00000";
+}
+
+
+
+
 // 1. update dates
 if (Q.month_actions >= 1) {
     Q.time += 1;
