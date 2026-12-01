@@ -20,7 +20,7 @@ if (Q.economic_growth) {
 
 Resources available: [+ resources +]
 
-SPD position: [? if spd_toleration : toleration ?][? if spd_in_government : in government - ?][? if spd_toleration == 0 and spd_in_government == 0 and spd_caretaker == 0 : opposition ?][? if spd_caretaker : caretaker government ?]
+S&D position: [? if spd_toleration : toleration ?][? if spd_in_government : in government - ?][? if spd_toleration == 0 and spd_in_government == 0 and spd_caretaker == 0 : opposition ?][? if spd_caretaker : caretaker government ?]
 [? if in_weimar_coalition and spd_in_government: Weimar Coalition ?][? if in_grand_coalition and spd_in_government: Grand Coalition ?][? if in_popular_front and spd_in_government: Popular Front ?][? if in_left_front and spd_in_government: Left Front ?][? if in_spd_majority and spd_in_government: SPD majority ?][? if in_minority_government and spd_in_government: minority government ?][? if in_emergency_government and spd_in_government: emergency government ?]
 
 [? if spd_in_government and not in_spd_majority and not in_left_front : Coalition dissent: [+ coalition_dissent : coalition_dissent +] ?]
@@ -38,22 +38,21 @@ Chancellor: [+ chancellor +] ([+ chancellor_party +])
 Reichstag composition:
 
 # 1928: 30, 1930: 25, 1932: 22
-{!<span class="tooltip-text" title="Socialists and Democrats">SPD</span>!}: [+ spd_r +]%
+{!<span class="tooltip-text" title="Socialists and Democrats">S&D</span>!}: [+ spd_r +]%
 [? if sapd_formed and sapd_r > 0: SAPD: [+ sapd_r +]% ?]
 # 1928: 15, 1930: 15, 1932: 
 {!<span class="tooltip-text" title="European People's Party">EPP</span>!}: [+ epp_r +]%
 # 1928: 10, 1930: 13
 {!<span class="tooltip-text" title="The Left">TL</span>!}: [+ left_r +]%
 # 1928: 5, 1930: 4 (as DstP)
-{!<span class="tooltip-text" title="The Greens">!}[? if not green_name: The Greens?][? if green_name != 0 : [+ green_name +]?]{!</span>!}: [+ green_r +]%
+{!<span class="tooltip-text" title="The Greens">Greens</span>!}: [+ green_r +]%
 # 1928: 9, 1930: 5
-{!<span class="tooltip-text" title="Renew Europe">RE</span>!}: [+ renew_r +]%
+{!<span class="tooltip-text" title="Renew Europe">Renew</span>!}: [+ renew_r +]%
 # 1928: 14, 1930: 7
 {!<span class="tooltip-text" title="Europe of Soverign Nations">ESN</span>!}: [+ esn_r +]%
 # 1928: 3, 1930: 18
 {!<span class="tooltip-text" title="Accelerationism">ACC</span>!}: [+ acc_r +]%
 # 1928: 9, 1930: 10
-Others: [+ other_r +]%
 
 [? if spd_in_government = 1 : Budget: [+ budget +] ?]
 
@@ -78,7 +77,7 @@ Economic growth: [+ economic_growth_2 +]%
 
 {!<span class="tooltip-text" title="European People's Party">EPP</span>!}: [+ epp_relation : relationships +]
 
-{!<span class="tooltip-text" title="The Greens">!}[? if not green_name: The Greens?][? if green_name != 0 : [+ green_name +]?]{!</span>!}: [+ green_relation : relationships +]
+{!<span class="tooltip-text" title="The Greens">Greens</span>!}: [+ green_relation : relationships +]
 
 {!<span class="tooltip-text" title="Renew Europe">RENEW</span>!}: [+ renew_relation : relationships +]
 
@@ -92,7 +91,7 @@ Economic growth: [+ economic_growth_2 +]%
 
 Ideology: [+ ideology +]
 
-{!<span class="tooltip-text" title="The Girondins want radical republican policies and wish to reunite us with the Left.">Girondins!} strength: [+ girondins_strength : strength +], dissent: [+ girondins_dissent : dissent +]
+{!<span class="tooltip-text" title="The Girondins want radical republican policies and wish to reunite us with the Left.">Girondins</span>!} strength: [+ girondins_strength : strength +], dissent: [+ girondins_dissent : dissent +]
 
 {!<span class="tooltip-text" title="The Neodemocrats wish to empower economic democracy, and are inspired off of the liberals and their success at political democracy.">Neodemocrats</span>!} strength: [+ neodemocrat_strength : strength +], dissent: [+ neodemocrat_dissent : dissent +]
 
@@ -171,7 +170,7 @@ EPP: [+ epp_votes +]%
 
 Left: [+ left_votes +]%
 
-[? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ green_votes +]%
+Green: [+ green_votes +]%
 
 Renew: [+ renew_votes +]%
 
@@ -193,7 +192,7 @@ Rural: SPD: [+ rural_spd_display +]%, EPP: [+ rural_epp_display +]%, Left: [+ ru
 
 Unemployed: SPD: [+ unemployed_spd_display +]%, EPP: [+ unemployed_epp_display +]%, Left: [+ unemployed_left_display +]%, [? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ unemployed_green_display +]%, Renew: [+ unemployed_renew_display +]%; ESN: [+ unemployed_esn_display +]%, ACC: [+ unemployed_acc_display +]%, Others: [+ unemployed_other_display +]% [? if sapd_formed: SAPD: [+ unemployed_sapd_display +]% ?]
 
-Catholics: SPD: [+ catholics_spd_display +]%, EPP: [+ catholics_epp_display +]%, Left: [+ catholics_left_display +]%, [? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ catholics_green_display +]%, Renew: [+ catholics_renew_display +]%; ESN: [+ catholics_esn_display +]%, ACC: [+ catholics_acc_display +]%, Others: [+ catholics_other_display +]% [? if sapd_formed: SAPD: [+ catholics_sapd_display +]% ?]
+Catholics: SPD: [+ christians_spd_display +]%, EPP: [+ christians_epp_display +]%, Left: [+ christians_left_display +]%, [? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ christians_green_display +]%, Renew: [+ christians_renew_display +]%; ESN: [+ christians_esn_display +]%, ACC: [+ christians_acc_display +]%, Others: [+ christians_other_display +]% [? if sapd_formed: SAPD: [+ christians_sapd_display +]% ?]
 
 Support for the Republic: [+ pro_republic_disp +]%
 Support for Accelerationism: [+ accelerationism_disp +]%
@@ -221,4 +220,4 @@ Our Relations with Other Parties due to Our {!<span class="tooltip-text" title="
 
 = Missions
 
-
+Democratization: [+ democratization +]
