@@ -20,7 +20,7 @@ if (Q.economic_growth) {
 
 Resources available: [+ resources +]
 
-{!<span class="tooltip-text" style="color: #e3000f" title="Socialists and Democrats">S&amp;D</span>!} position: [? if spd_toleration : toleration ?][? if spd_in_government : in government - ?][? if spd_toleration == 0 and spd_in_government == 0 and spd_caretaker == 0 : opposition ?][? if spd_caretaker : caretaker government ?]
+{!<span class="tooltip-text" style="color:!}[+ sd_color +]{!;" title="Socialists and Democrats">S&amp;D</span>!} position: [? if spd_toleration : toleration ?][? if spd_in_government : in government - ?][? if spd_toleration == 0 and spd_in_government == 0 and spd_caretaker == 0 : opposition ?][? if spd_caretaker : caretaker government ?]
 [? if in_weimar_coalition and spd_in_government: Weimar Coalition ?][? if in_grand_coalition and spd_in_government: Grand Coalition ?][? if in_popular_front and spd_in_government: Popular Front ?][? if in_left_front and spd_in_government: Left Front ?][? if in_spd_majority and spd_in_government: SPD majority ?][? if in_minority_government and spd_in_government: minority government ?][? if in_emergency_government and spd_in_government: emergency government ?]
 
 [? if spd_in_government and not in_spd_majority and not in_left_front : Coalition dissent: [+ coalition_dissent : coalition_dissent +] ?]
@@ -38,7 +38,7 @@ Chancellor: [+ chancellor +] ([+ chancellor_party +])
 Reichstag composition:
 
 # 1928: 30, 1930: 25, 1932: 22
-{!<span class="tooltip-text" style="color: #e3000f" title="Socialists and Democrats">S&D</span>!}: [+ spd_r +]%
+{!<span class="tooltip-text" style="color:!}[+ sd_color +]{!;" title="Socialists and Democrats">S&amp;D</span>!}: [+ spd_r +]%
 [? if sapd_formed and sapd_r > 0: SAPD: [+ sapd_r +]% ?]
 # 1928: 15, 1930: 15, 1932: 
 {!<span class="tooltip-text" style="color: #3399FF" title="European People's Party">EPP</span>!}: [+ epp_r +]%
@@ -122,7 +122,7 @@ if (Q.csp_strength) {
 
 = Paramilitaries
 
-{!<span class="tooltip-text" title="The Popular Front is a popular organization for defending democracy, mostly affiliated with the Progressive Alliance of Socialists and Democrats.">Popular-Front</span>!} Strength: [+ pf_strength_2 +] thousand
+{!<span class="tooltip-text" style="color:!}[+ sd_color +]{!;" title="The Popular Front is a popular organization for defending democracy, mostly affiliated with the Progressive Alliance of Socialists and Democrats.">Popular-Front</span>!} Strength: [+ pf_strength_2 +] thousand
 
 Popular Front Militarization: [+ pf_militancy : militancy +]
 
@@ -162,7 +162,7 @@ Q.accelerationism_disp = (Q.accelerationism);
 
 (if the election were to be held now):
 
-SPD: [+ spd_votes +]%
+{!<span class="tooltip-text" style="color:!}[+ sd_color +]{!;" title="Socialists and Democrats">S&amp;D</span>!}: [+ spd_votes +]%
 
 [? if sapd_formed: SAPD: [+ sapd_votes +]% ?]
 
@@ -182,17 +182,17 @@ Others: [+ other_votes +]%
 
 **Detailed results for each demographic**
 
-Workers: SPD: [+ workers_spd_display +]%, EPP: [+ workers_epp_display +]%, Left: [+ workers_left_display +]%, [? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ workers_green_display +]%, Renew: [+ workers_renew_display +]%; ESN: [+ workers_esn_display +]%, acc: [+ workers_acc_display +]%, Others: [+ workers_other_display +]% [? if sapd_formed: SAPD: [+ workers_sapd_display +]% ?]
+Workers: {!<span class="tooltip-text" style="color:!}[+ sd_color +]{!;" title="Socialists and Democrats">S&amp;D</span>!}: [+ workers_spd_display +]%, EPP: [+ workers_epp_display +]%, Left: [+ workers_left_display +]%, [? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ workers_green_display +]%, Renew: [+ workers_renew_display +]%; ESN: [+ workers_esn_display +]%, acc: [+ workers_acc_display +]%, Others: [+ workers_other_display +]% [? if sapd_formed: SAPD: [+ workers_sapd_display +]% ?]
 
-New Middle Class: SPD: [+ new_middle_spd_display +]%, EPP: [+ new_middle_epp_display +]%, Left: [+ new_middle_left_display +]%, [? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ new_middle_green_display +]%, Renew: [+ new_middle_renew_display +]%; ESN: [+ new_middle_esn_display +]%, ACC: [+ new_middle_acc_display +]%, Others: [+ new_middle_other_display +]% [? if sapd_formed: SAPD: [+ new_middle_sapd_display +]% ?]
+New Middle Class: {!<span class="tooltip-text" style="color:!}[+ sd_color +]{!;" title="Socialists and Democrats">S&amp;D</span>!}: [+ new_middle_spd_display +]%, EPP: [+ new_middle_epp_display +]%, Left: [+ new_middle_left_display +]%, [? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ new_middle_green_display +]%, Renew: [+ new_middle_renew_display +]%; ESN: [+ new_middle_esn_display +]%, ACC: [+ new_middle_acc_display +]%, Others: [+ new_middle_other_display +]% [? if sapd_formed: SAPD: [+ new_middle_sapd_display +]% ?]
 
-Old Middle Class: SPD: [+ old_middle_spd_display +]%, EPP: [+ old_middle_epp_display +]%, Left: [+ old_middle_left_display +]%, [? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ old_middle_green_display +]%, Renew: [+ old_middle_renew_display +]%; ESN: [+ old_middle_esn_display +]%, ACC: [+ old_middle_acc_display +]%, Others: [+ old_middle_other_display +]% [? if sapd_formed: SAPD: [+ old_middle_sapd_display +]% ?]
+Old Middle Class: {!<span class="tooltip-text" style="color:!}[+ sd_color +]{!;" title="Socialists and Democrats">S&amp;D</span>!}: [+ old_middle_spd_display +]%, EPP: [+ old_middle_epp_display +]%, Left: [+ old_middle_left_display +]%, [? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ old_middle_green_display +]%, Renew: [+ old_middle_renew_display +]%; ESN: [+ old_middle_esn_display +]%, ACC: [+ old_middle_acc_display +]%, Others: [+ old_middle_other_display +]% [? if sapd_formed: SAPD: [+ old_middle_sapd_display +]% ?]
 
-Rural: SPD: [+ rural_spd_display +]%, EPP: [+ rural_epp_display +]%, Left: [+ rural_left_display +]%, [? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ rural_green_display +]%, Renew: [+ rural_renew_display +]%; ESN: [+ rural_esn_display +]%, ACC: [+ rural_acc_display +]%, Others: [+ rural_other_display +]% [? if sapd_formed: SAPD: [+ rural_sapd_display +]% ?]
+Rural: {!<span class="tooltip-text" style="color:!}[+ sd_color +]{!;" title="Socialists and Democrats">S&amp;D</span>!}: [+ rural_spd_display +]%, EPP: [+ rural_epp_display +]%, Left: [+ rural_left_display +]%, [? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ rural_green_display +]%, Renew: [+ rural_renew_display +]%; ESN: [+ rural_esn_display +]%, ACC: [+ rural_acc_display +]%, Others: [+ rural_other_display +]% [? if sapd_formed: SAPD: [+ rural_sapd_display +]% ?]
 
-Unemployed: SPD: [+ unemployed_spd_display +]%, EPP: [+ unemployed_epp_display +]%, Left: [+ unemployed_left_display +]%, [? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ unemployed_green_display +]%, Renew: [+ unemployed_renew_display +]%; ESN: [+ unemployed_esn_display +]%, ACC: [+ unemployed_acc_display +]%, Others: [+ unemployed_other_display +]% [? if sapd_formed: SAPD: [+ unemployed_sapd_display +]% ?]
+Unemployed: {!<span class="tooltip-text" style="color:!}[+ sd_color +]{!;" title="Socialists and Democrats">S&amp;D</span>!}: [+ unemployed_spd_display +]%, EPP: [+ unemployed_epp_display +]%, Left: [+ unemployed_left_display +]%, [? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ unemployed_green_display +]%, Renew: [+ unemployed_renew_display +]%; ESN: [+ unemployed_esn_display +]%, ACC: [+ unemployed_acc_display +]%, Others: [+ unemployed_other_display +]% [? if sapd_formed: SAPD: [+ unemployed_sapd_display +]% ?]
 
-Catholics: SPD: [+ christians_spd_display +]%, EPP: [+ christians_epp_display +]%, Left: [+ christians_left_display +]%, [? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ christians_green_display +]%, Renew: [+ christians_renew_display +]%; ESN: [+ christians_esn_display +]%, ACC: [+ christians_acc_display +]%, Others: [+ christians_other_display +]% [? if sapd_formed: SAPD: [+ christians_sapd_display +]% ?]
+Catholics: {!<span class="tooltip-text" style="color:!}[+ sd_color +]{!;" title="Socialists and Democrats">S&amp;D</span>!}: [+ christians_spd_display +]%, EPP: [+ christians_epp_display +]%, Left: [+ christians_left_display +]%, [? if not green_name: green?][? if green_name != 0 : [+ green_name +]?]: [+ christians_green_display +]%, Renew: [+ christians_renew_display +]%; ESN: [+ christians_esn_display +]%, ACC: [+ christians_acc_display +]%, Others: [+ christians_other_display +]% [? if sapd_formed: SAPD: [+ christians_sapd_display +]% ?]
 
 Support for the Republic: [+ pro_republic_disp +]%
 Support for Accelerationism: [+ accelerationism_disp +]%
