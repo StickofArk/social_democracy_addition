@@ -14,44 +14,44 @@ While agricultural policy has never been the domain of the {!<span class="toolti
 - @land_maintenance
 - @agricultural_finance
 - @pro_consumer
-- @state_buyer
+- @solar_punk
 - @root: Do not enact any policies for now.
 - @easy_discard
 - @cancel_advisor_action
 
 @land_maintenance
 title: Land Maintenance
-subtitle: -1 budget - Grant farmers resources to maintain their land without resorting to short-term methods.
-unavailable-subtitle: [? if budget <= 0 : Requires 1 budget. ?] [? if judicial_reform < 2 : The judiciary would never allow this. ?]
-choose-if: judicial_reform >= 2 and budget > 0
-on-arrival: budget -= 1; land_reform += 1; coalition_dissent += 1; rural_spd += 5*(1-dissent); rural_nsdap -= 4*(1-dissent); unemployed -= 1 if unemployed >= 5; dvp_relation -= 5; z_relation -= 4; left_strength += 8; left_dissent -= 5; rural_sol += 3; rural_policy += 1; coup_progress += 1; agriculture_goal_completed += 1;
+subtitle: -1 budget - Grant farmers cash to maintain their land without resorting to short-term methods. Can only be done 4 times.
+unavailable-subtitle: [? if budget <= 0 : We need more cash. ?]
+choose-if: budget > 0
+on-arrival: budget -= 1; land_reform += 1; coalition_dissent += 1; rural_spd += 5*(1-dissent); rural_acc -= 4*(1-dissent); unemployed -= 1 if unemployed >= 5; green_relation += 4; rural_sol += 3; rural_policy += 1; agriculture_goal_completed += 1;
 max-visits: 4
 
-With our policy of land reform, we are acquiring farmland from large estates, and giving the land to farmworkers' associations and small peasants. In essence, this brings class struggle to the countryside, breaking the semi-feudal property relations present in East Prussia and other areas with large estates. The bourgeois parties and large farmers despise our intrusion into the sacredness of private property, while leftists are cautiously optimistic.
+The farmers use their new cash to maintain their fields. As this is a transaction, we only lose cash we already have.
 
 
 @agricultural_finance
 title: Agricultural Financing
-subtitle: -1 budget - Increase financing for agricultural credit and insurance.
+subtitle: +4 expenses - Increase the budget for our agricultural ministry.
 choose-if: budget >= 1
-on-arrival: budget -= 1; agricultural_finance += 1; rural_spd += 5*(1-dissent); rural_nsdap -= 3*(1-dissent); peoples_party_support += 1; center_dissent += 5; left_dissent += 4; rural_sol += 4; rural_policy += 1; economic_growth += 0.2;
+on-arrival: expenses += 4; agricultural_finance += 1; rural_spd += 5*(1-dissent); rural_acc -= 5*(1-dissent); rural_esn -= 2*(1-dissent); peoples_party_support += 1; rural_sol += 4; rural_policy += 1; economic_growth += 0.2; inflation += 0.3; revenue += 1;
 
-We have increased financial support for small farmers, providing access to credit and insurance, saving them from privation. The left and center of our party are opposed to our rural policy, seeing these policies as giveaways to petit-bourgeois farmers.
+We have increased financial support for our agricultural ministry, which has brought us some goodwill from the farmers. The farmers' lives improve.
 
 
 @pro_consumer
-title: Food Procurement
-subtitle: -1 budget - Provide inexpensive food for workers.
-choose-if: budget >= 1
-on-arrival: budget -= 1; pro_consumer += 1; workers_spd += 4*(1-dissent); unemployed_spd += 4*(1-dissent); workers_sol += 4; coalition_dissent += 1 if black_thursday_seen; economic_growth += 0.2;
+title: Mechanization
+subtitle: -2 budget - Mechanize the farmland to provide more food to the workers.
+choose-if: budget >= 2
+on-arrival: budget -= 2; pro_consumer += 1; workers_spd += 4*(1-dissent); unemployed_spd += 4*(1-dissent); workers_sol += 4; unemployed_sol += 3; green_relation -= 4; economic_growth += 0.2; earth_dissent += 8; revenue += 1;
 
-We have increased state purchasing of food staples to provide to urban workers and the poor. This benefits workers more than it benefits farmers, as we are negotiating for lower purchase prices. [? if black_thursday_seen and (in_weimar_coalition or in_grand_coalition) : Our coalition partners consider this policy to be a wasteful handout. ?]
+Our decision pleases the workers and unemployed, but the greens dislike it due to the damages on the environment.
 
-@state_buyer
-title: State Buyer
-subtitle: -2 budget - Create a state monopoly for grain purchases, guaranteeing prices for farmers and stable prices for consumers. [? if judicial_reform < 2 : The judiciary would never allow this. ?]
-choose-if: budget >= 2 and judicial_reform >= 2
-on-arrival: budget -= 2; state_buyer = 1; rural_spd += 5*(1-dissent); rural_nsdap -= 3*(1-dissent); workers_spd += 4*(1-dissent); unemployed_spd += 5*(1-dissent); coalition_dissent += 1 if (in_grand_coalition or in_weimar_coalition); dvp_relation -= 5; z_relation -= 3; peoples_party_support += 1; rural_policy += 2; capital_strike_progress += 1; economic_growth += 0.4;
+@solar_punk
+title: Solar Punk
+subtitle: -5 budget - Build solarpunk technology for the farmers. [? if judicial_reform < 1 : The judiciary would never allow this. ?]
+choose-if: budget >= 5 and judicial_reform >= 1
+on-arrival: budget -= 5; state_buyer = 1; rural_spd += 6*(1-dissent); rural_esn -= 3*(1-dissent); workers_spd += 4*(1-dissent); unemployed_spd += 5*(1-dissent); coalition_dissent += 1 if in_grand_coalition; renew_relation -= 5; green_relation += 5; peoples_party_support += 1; rural_policy += 2; capital_strike_progress += 1; economic_growth += 0.4; rural_sol += 1;
 max-visits: 1
 
-Our new purchasing agency guarantees fair prices for farmers, while also providing lower food prices for workers and the urban poor. This policy necessitates heavy spending and an unprecedented level of state intervention in the economy, raising the ire of conservative economists.
+The farmers enjoy the new technology, which can deal with the tumultuous environment. The greens applaud us, while renew condemns us.
