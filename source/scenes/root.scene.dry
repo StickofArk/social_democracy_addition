@@ -552,6 +552,16 @@ Q.march_on_berlin_timer = 0;
 // Party Centralization Variables
 Q.delegate = 0;
 
+// Degradation Dissent Variables (already defined accelerationism so no need to do so here.)
+
+Q.unholy_dissent = 0;
+Q.meteor_dissent = 0;
+Q.earth_dissent = 0; 
+Q.material_dissent = 0; 
+Q.centralization_dissent = 0;
+Q.relations_dissent = 0; 
+
+
 // all the initial advisors are centrists.
 Q.wels_advisor = 1; // Otto Wels
 Q.muller_advisor = 1; // Hermann Müller
