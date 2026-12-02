@@ -236,11 +236,11 @@ Q.economic_growth = 0.4;
 Q.economic_expansion = 0;
 
 // quality of life (as % of 2068 - currently unused - should be welfare-adjusted.)
-Q.workers_qol = 100;
-Q.rural_qol = 100;
-Q.unemployed_qol = 100;
-Q.old_middle_qol = 100;
-Q.new_middle_qol = 100;
+Q.workers_qol = 40;
+Q.rural_qol = 30;
+Q.unemployed_qol = 10;
+Q.old_middle_qol = 80;
+Q.new_middle_qol = 60;
 
 Q.classes = ['workers', 'old_middle', 'new_middle', 'rural', 'unemployed', 'christians'];
 Q.parties = ['spd', 'left', 'epp', 'green', 'renew', 'esn', 'acc', 'other'];
