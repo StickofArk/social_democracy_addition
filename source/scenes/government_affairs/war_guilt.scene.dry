@@ -9,7 +9,7 @@ max-visits: 1
 
 = Reichstag War Guilt Inquiry
 
-The War Guilt Inquiry has been an intermittent Reichstag committee for investigating the causes of the Great War and the German defeat. So far, it has faced massive resistance from the military establishment up to President Hindenburg.
+The War Guilt Inquiry is an organization that seeks to understand how we managed to hold out in the hyperwar. Why did we hold on, when so many others let go?
 
 - @restart: Restart the inquiry.
 - @root: Do nothing.
@@ -19,16 +19,24 @@ The War Guilt Inquiry has been an intermittent Reichstag committee for investiga
 @restart
 on-arrival: war_guilt += 1
 
-What is the goal of this tribunal?
+What did the tribunal find out?
 
-- @pure_history: To provide a historical record of the events of the war.
-- @rewrite: To revise the popular German histories and finally put to rest the "stabbed in the back" myth.
+- @liberty: It was through the rights of the people that we had the freedom to live on.
+- @equality: The dream of equality let all of us fight, no matter who was who.
+- @fraternity: Our bonds with each other are the reason we never fell.
 
-@pure_history
+@liberty
+on-arrival: pacifism += 1; nationalism -= 5*(1-dissent); pro_republic += 5*(1-dissent); regulationist_strength += 4; redistributor_strength +=4; renew_relation += 4;
 
-The history is being compiled, as it always has been.
+The people wanted liberty, so now we shall give it to them. 
 
-@rewrite
-on-arrival: pacifism += 1; nationalism -= 5*(1-dissent); pro_republic += 5*(1-dissent); coup_progress += 1
+@equality
+on-arrival: girondins_strength += 4; neodemocrat_strength += 4; socialism += 4; left_relation += 4;
 
-Destroying the "stabbed in the back" myth, in addition to finally correcting the historical record, would do a great deal to improve our party's reputation. This is why it would be resisted by the military establishment every step of the way.
+The people wanted equality, so we will light the torch for them.
+
+@fraternity
+on-arrival: leftcons_strength += 4; epp_relation += 4;
+
+The people want fraternity, so we can build a society with trust.
+
