@@ -9,11 +9,11 @@ card-image: img/muller_cabinet.jpg
 
 = Coalition Affairs
 
-Our coalition is in trouble. The right-leaning members of the Center [? if in_grand_coalition: and DVP ?] are constantly criticizing us for our policies, and are threatening to call a vote of no confidence to collapse this government[? if spd_prussia :, or to do the same for our government in the state of Prussia ?].
+Our coalition is in trouble. The right-leaning members of the EPP [? if in_grand_coalition: and Renew ?] are constantly criticizing us for our policies, and are threatening to call a vote of no confidence to collapse this government[? if spd_prussia :, or to do the same for our government in the state of Prussia ?].
 
 How do we reduce tensions with the coalition?
 
-- @promise_cuts: Agree to the bourgeois plans to cut welfare.
+- @promise_cuts: Agree to cut welfare. 
 - @resources: Use our party resources to support our allies.
 - @bring_down: Instead, we will bring down the government with a no-confidence vote, and call for new elections.
 - @no_change: Take none of these actions.
@@ -21,28 +21,30 @@ How do we reduce tensions with the coalition?
 
 
 @promise_cuts
-on-arrival: workers_spd -= 5; unemployed_spd -= 6; workers_kpd += 5; unemployed_kpd += 3; unemployed_nsdap += 3; left_dissent += 10; labor_dissent += 5; welfare -= 1; budget += 1; coalition_dissent = 0
+on-arrival: workers_spd -= 5; unemployed_spd -= 6; workers_left += 5; unemployed_left += 3; unemployed_acc += 3; gironins_dissent += 10; neodemocrat_dissent += 5; redistributor_dissent += 5; welfare -= 1; budget += 1; coalition_dissent = 0
 
 Fine. By cutting welfare, we have reduced dissent within the coalition.
 
 @resources
-subtitle: -2 resources
+subtitle: -3 resources
 view-if: historical_mode = 0
-unavailable-subtitle: Not enough resources (need 2).
-choose-if: resources >= 2
-on-arrival: resources -= 2; coalition_dissent -= 1
+unavailable-subtitle: Not enough resources (need 3).
+choose-if: resources >= 3
+on-arrival: resources -= 3; coalition_dissent -= 1; workers_spd -= 1; unemployed_spd -= 1; new_middle_spd -= 1; old_middle_spd -= 1; rural_spd -= 1; christians_spd -= 1;
 
-By transferring campaign funds to our coalition partners, we can make our policies more acceptable to them. Some would call this corruption, but perhaps it is necessary to save democracy.
+By transferring campaign funds to our coalition partners, they will tolerate our policies. Some would call this corruption, but perhaps it is necessary to save democracy.
+
+Our coalition partners immediately use the money to steal some of our voters.
 
 @no_change
 
-No. We will not do this.
+No. We will not stoop to such a level.
 
 @bring_down
 subtitle: Bring down this government before our opponents do.
-on-arrival: spd_in_government = 0; in_grand_coalition = 0; in_weimar_coalition = 0; chancellor = "Brüning"; chancellor_party = "Z"; next_election_time = time + 3 if next_election_time > time+3; next_election_month = month + 3 if next_election_time >= time+3; next_election_year = year if next_election_time >= time+3; next_election_year += 1 if next_election_month > 12; next_election_month -= 12 if next_election_month > 12; spd_toleration = 0; left_strength += 8; pro_republic -= 5; new_middle_spd -= 3; rural_spd -= 3; old_middle_spd -= 3; catholics_spd -= 3; reformist_dissent += 5
+on-arrival: spd_in_government = 0; in_grand_coalition = 0; in_weimar_coalition = 0; chancellor = "Brüning"; chancellor_party = "EPP"; next_election_time = time + 3 if next_election_time > time+3; next_election_month = month + 3 if next_election_time >= time+3; next_election_year = year if next_election_time >= time+3; next_election_year += 1 if next_election_month > 12; next_election_month -= 12 if next_election_month > 12; spd_toleration = 0; girondins_strength += 8; pro_republic -= 5; new_middle_spd -= 3; rural_spd -= 3; old_middle_spd -= 3; catholics_spd -= 3; regulationist_dissent += 5
 
-We have called for a vote of no confidence in ourselves, and have brought down this government. Chancellor [+ chancellor +] currently rules as acting chancellor.
+We brought down this government. Chancellor [+ chancellor +] currently rules as acting chancellor.
 
-New elections have been set for [+ next_election_month : month +] [+ next_election_year +].
+New elections have been set for [+ next_election_month : month +] [+ next_election_year +]. 
 
