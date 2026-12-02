@@ -1,0 +1,77 @@
+title: Deficit
+subtitle: We don't have enough money to do everything.
+view-if: budget < 0 and spd_in_government and month = 1
+new-page: true
+max-visits: 1
+on-arrival: new_middle_spd -= 1; old_middle_spd -= 1; rural_spd -= 1; workers_spd -= 1; unemployed_spd -= 1; renew_relation -= 6; economic_growth -= 1
+tags: event
+
+= Deficit
+
+Because of our government's reckless spending, we aren't able to afford all of our expenses. What should we do?
+
+- @taxes: Raise taxes to cover the deficit.
+- @austerity: Reduce welfare and social spending.
+- @nothing: We will not take any action for now.
+- @watch: Just watch us. The economy *will* improve.
+
+@taxes
+
+And what taxes shall we raise?
+
+- @tax1
+- @tax2
+- @tax3
+- @tax4
+- @tax5
+
+@tax1
+title: Tax the 1% and be done with this.
+on-arrival: rich_tax_rates += 1; revenue += 3; redistributor_dissent -= 3; girondins_dissent -= 3; regulationist_dissent -=5;
+
+Raising taxes hurts our relationship with the billionaires. Well, is that a bad thing, really? Not like they were loyal to us anyway.
+
+@tax2
+title: Tax the upper middle class who have wealth.
+on-arrival: upper_tax_rates +=1; revenue += 2; redistributor_dissent -= 4; girondins_dissent -=3; regulationist_dissent -= 4; old_middle_class_spd -= 3; 
+
+Raising taxes on the upper middle class hurts our relation with the old middle class. 
+
+@tax3
+title: Hate to say it, but the middle class is the one with the cash to help us.
+on-arrival: middle_tax_rates +=1; revenue +=2; girondins_dissent += 2; regulationist_dissent -= 2; old_middle_class_spd -= 1; new_middle_class_spd -= 3;
+
+Raising taxes on the middle class is not an easy decision, and many leave us for it.
+
+@tax4
+title: The workers need to help contribute as well.
+on-arrival: lower_tax_rates += 1; revenue += 1; girondins_dissent += 5; neodemocrats_dissent += 3; redistributor_dissent += 1; left_relation -= 4; workers_spd -= 4;
+
+The working class was our base, and this buys us no goodwill from the party.
+
+@tax5
+title: The unemployed need to pay more taxes.
+choose-if: year = 2000
+unavailable-subtitle: They don't earn cash. We just be recieving our own welfare back.
+on-arrival: poor_tax_rates += 1; girondins_dissent += 100000
+
+With the year 2000 strangely occuring now, the girondins have decided we have been compromised by acclerationists and flee.
+  
+@austerity
+on-arrival: welfare -= 1; budget += 1; capital_strike_progress -= 2; new_middle_spd += 4*(1-dissent); old_middle_spd += 4*(1-dissent); workers_spd -= 5; unemployed_spd -= 5; unemployed -= 1; left_dissent += 5; labor_dissent += 5; center_dissent += 5; kpd_coalition_dissent += 1; inflation -= 1;
+subtitle: [? if accelerationism < 0: You recieve a message from the hyper-left... ?]
+
+[? if accelerationism < 0: Hey, it's me! Austerity! Tax me anything! I'll tax, about, a billion things! I'll cut ANYTHING! ... What's the capital of France? Oh oui oui oui, donne moi ton fric! Merci. ... What does the cow say? Oh moo moo moo, I tax that too! All Day. ... Do you pay alone? You pay off all your loans? 1 2 3 and so.. Where did all your money go? ... Hey, it's me! Austerity! Tax me anything! I'll tax, about, a billion things! I'll cut ANYTHING! ... Why's the funds locked up so tight? Oh tee hee hee.. livings not free. Stay here. ... Why- Why does the system cheat? Oh it's not cheap, making tariffs, ka-ching. ... Do you pay alone? You pay off all your loans? 1 2 3 and so.. Where did all your money go? ... Hey, it's me! Austerity! Tax me anything! I'll tax, about, a billion things! I'll cut ANYTHING! ... Come.. come closer. Get taxed by me, Hundred Percent! TAX ME! ...  Hey, it's me! Austerity! Tax me anything! I'll tax, about, a billion things! I'll cut ANYTHING! ?]
+
+[? if accelerationism < 0: My bran hurts... ?]
+ 
+Cutting welfare improves our relationship with the capitalists, but it hurts our working-class base.
+
+
+@nothing
+
+Realistically, there is nothing we can do.
+
+@watch
+
+Presumably, we have an economic plan that will lead us out of the crisis. The capitalists do not trust us, but we will show them eventually.
