@@ -101,9 +101,9 @@ if (Q.dissent < 0) {
 if (Q.ideology == "girondins"){
     Q.sd_color = "#E42728";
 } else if (Q.ideology == "neodemocrat"){
-    Q.sd_color = "E3000F";
+    Q.sd_color = "#E3000F";
 } else if (Q.ideology == "redistributor"){
-    Q.sd_color = "FF3333";
+    Q.sd_color = "#FF3333";
 } else if (Q.ideology == "regulationist"){
     Q.sd_color = "#FF2974";
 } else if (Q.ideology == "leftcons"){
