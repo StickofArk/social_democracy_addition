@@ -204,7 +204,8 @@ if (Q.month_actions >= 1) {
     if (Q.delegate >= 1){
         Q.resources += 1;
     }
-
+    if (Q.month = 12) 
+    Q.budget += (Q.revenue - Q.expenses)
     //////////////////////////////// Education & Science support/economic changes
     if (Q.major_curriculum && Q.major_curriculum == "democratic") {
         if (Q.pro_republic < 60) {
