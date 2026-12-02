@@ -51,7 +51,7 @@ Our decision pleases the workers and unemployed, but the greens dislike it due t
 title: Solar Punk
 subtitle: -5 budget - Build solarpunk technology for the farmers. [? if judicial_reform < 1 : The judiciary would never allow this. ?]
 choose-if: budget >= 5 and judicial_reform >= 1
-on-arrival: budget -= 5; state_buyer = 1; rural_spd += 6*(1-dissent); rural_esn -= 3*(1-dissent); workers_spd += 4*(1-dissent); unemployed_spd += 5*(1-dissent); coalition_dissent += 1 if in_grand_coalition; renew_relation -= 5; green_relation += 5; peoples_party_support += 1; rural_policy += 2; capital_strike_progress += 1; economic_growth += 0.4; rural_sol += 1;
+on-arrival: budget -= 5; state_buyer = 1; rural_spd += 6*(1-dissent); rural_esn -= 3*(1-dissent); workers_spd += 4*(1-dissent); unemployed_spd += 5*(1-dissent); coalition_dissent += 1 if in_grand_coalition; renew_relation -= 5; green_relation += 5; peoples_party_support += 1; rural_policy += 2; capital_strike_progress += 1; economic_growth += 0.4; rural_sol += 1; earth_dissent -= 5;
 max-visits: 1
 
-The farmers enjoy the new technology, which can deal with the tumultuous environment. The greens applaud us, while renew condemns us.
+The farmers enjoy the new technology, which can deal with the tumultuous environment. The earth in Europa recovers a bit. The greens applaud us, while renew condemns us.
