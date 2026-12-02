@@ -54,7 +54,11 @@ Reichstag composition:
 {!<span class="tooltip-text" style="color: #954B00" title="Accelerationism">ACC</span>!}: [+ acc_r +]%
 # 1928: 9, 1930: 10
 
-[? if spd_in_government = 1 : Budget: [+ budget +] ?]
+
+Revenue: [+ revenue +]
+Expenses: [+ expenses +]
+Budget: [+ budget +]
+
 
 Next election: [+ next_election_month : month +] [+ next_election_year +]
 
