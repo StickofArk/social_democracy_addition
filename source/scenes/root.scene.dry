@@ -455,8 +455,11 @@ Q.science = 0;
 Q.education_science = 0;
 
 // Tax rates relative to 2068 baseline
+Q.poor_tax_rates = 0;
 Q.lower_tax_rates = 0;
+Q.middle_tax_rates = 0;
 Q.upper_tax_rates = 0;
+Q.rich_tax_rates = 0;
 Q.tariffs = 0;
 
 Q.electoral_threshold = 0;
