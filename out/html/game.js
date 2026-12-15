@@ -226,6 +226,23 @@
     }
   };
 
+window.newsTab = "status.news_a";
+
+window.updateNewsSidebar = function() {
+    $('#news_content').empty();
+    var scene = dendryUI.game.scenes[window.newsTab];
+    dendryUI.dendryEngine._runActions(scene.onArrival);
+    var displayContent = dendryUI.dendryEngine._makeDisplayContent(scene.content, true);
+    $('#news_content').append(dendryUI.contentToHTML.convert(displayContent));
+};
+
+window.changeNewsTab = function(newTab, tabId) {
+    $('#right_sidebar .tab_button').removeClass('active');
+    $('#' + tabId).addClass('active');
+    window.newsTab = newTab;
+    window.updateNewsSidebar();
+};
+  
   // TODO: have some code for tabbed sidebar browsing.
   window.updateSidebar = function() {
       $('#qualities').empty();
@@ -241,7 +258,7 @@
           return;
       }
       var tabButton = document.getElementById(tabId);
-      var tabButtons = document.getElementsByClassName('tab_button');
+      var tabButtons = document.querySelectorAll('#stats_sidebar .tab_button');
       for (i = 0; i < tabButtons.length; i++) {
         tabButtons[i].className = tabButtons[i].className.replace(' active', '');
       }
@@ -252,6 +269,7 @@
 
   window.onDisplayContent = function() {
       window.updateSidebar();
+      window.updateNewsSidebar();
   };
 
   /*
