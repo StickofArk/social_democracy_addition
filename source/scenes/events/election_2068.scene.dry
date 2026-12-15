@@ -1433,18 +1433,26 @@ go-to: ministries
 title: Drop the Technology Ministry
 view-if: technology_minister_party = "S&D"
 on-arrival: technology_minister = 'EPP_Placeholder_Guy'; technology_minister_party = 'epp'; leverage += 10;
+tags: drop_mins_1928
+go-to: ministries
 
 @drop_welfare
 title: Drop the Welfare Ministry
 view-if: welfare_minister_party = "S&D"
 on-arrival: welfare_minister = 'ESN_Placeholder_Guy'; welfare_minister_party = 'esn'; leverage += 10;
+tags: drop_mins_1928
+go-to: ministries
 
 @drop_infrastructure
 title: Drop the Infrastructure Ministry
 view-if: infrastructure_minister_party = "S&D"
 on-arrival: infrastructure_minister = 'EPP_Placeholder_Guy'; infrastructure_minister_party = 'epp'; leverage += 10;
+tags: drop_mins_1928
+go-to: ministries
 
 @drop_culture
 title: Drop the Culture Ministry
 view-if: culture_minister_party = "S&D"
 on-arrival: culture_minister = 'EPP_Placeholder_Guy'; culture_minister_party = 'epp'; leverage += 10;
+tags: drop_mins_1928
+go-to: ministries
