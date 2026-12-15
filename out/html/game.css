@@ -182,7 +182,7 @@ blockquote + blockquote.attribution {
 /* This is mostly copied from undum. */
 #mid_panel {
   margin: 0 16rem;
-  margin-right: 13.5em;
+  margin-right: 16em;
 }
 #page {
   margin: 0 auto;
