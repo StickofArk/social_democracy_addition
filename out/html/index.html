@@ -360,9 +360,13 @@
                     <div id="qualities">
                     </div>
                 </div>
-              <div id="right_sidebar" class="tools right">
-                  <h2>Bulletin</h2>
-                  <p>News</p>
+              <div class="tab_container">
+                  <button class="tab_button active" id="news_a_tab"
+                    onclick="window.changeNewsTab('status.news_a', 'news_a_tab');">News A</button>
+                  <button class="tab_button" id="news_b_tab"
+                    onclick="window.changeNewsTab('status.news_b', 'news_b_tab');">News B</button>
+                  </div>
+                    <div id="news_content"></div>
               </div>
             </div>
 
