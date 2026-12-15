@@ -1362,7 +1362,7 @@ subtitle: The Ministry responsible for keeping our heritages and uniting us desp
 unavailable-subtitle: We do not have enough leverage.
 tags: mins_1928
 choose-if: leverage >= 10
-view-if: welfare_minister_party != "S&D"
+view-if: culture_minister_party != "S&D"
 on-arrival: leverage -= 10; culture_minister_party = "S&D"; culture_minister = "S&D_Culture_Placeholder_Guy"
 go-to: ministries
 
