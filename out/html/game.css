@@ -19,16 +19,14 @@ body {
   overflow-y: scroll;
 }
 body.dark-mode {
---bg-color: #111b22;
---content-bg-color: #1b2a34;
---text-color: #e5edf0;
---border-color: #607986;
---link-color: #68c7b7;
---tab-bg-color: #263a45;
---tab-color: #304853;
---tab-hover-color: #3a5660;
---card-border-color: #526873;
---card-bg-color: #263a45;
+--content-bg-color: #272b2e;
+--border-color: #737b80;    
+--link-color: #79bdb3;      
+--tab-bg-color: #50565a;  
+--tab-color: #4a5054;      
+--tab-hover-color: #5c6469; 
+--card-border-color: #4c5357;
+--card-bg-color: #3f4549;   
 }
 body.dark-mode #content {
   border-style: double;
