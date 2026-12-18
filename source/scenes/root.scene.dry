@@ -9,7 +9,7 @@ go-to: start_menu_2
 = Social Democracy: An Accelerationist Apocalypse
 
 @start_menu_2
-{!<div style="text-align: center; width: 100%;">img/Pale_Horse.png</div>!}
+face-image: img/Pale_Horse.png
 
 - @start: Start game
 - @election_simulation: Election simulation
