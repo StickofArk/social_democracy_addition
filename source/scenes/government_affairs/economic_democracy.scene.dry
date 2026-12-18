@@ -36,7 +36,7 @@ The trade unions, elected by workers at their respective businesses, have been i
 @expand_councils_2
 title: Enforce workplace democracy around the workplace.
 subtitle: The workers will gain more control over the economy.
-view-if: works_councils >= 3 and ideology != "regulationist" and ideology != "redistributor";
+view-if: works_councils >= 3 and ideology != "regulationist" and ideology != "redistributor"
 on-arrival: economic_democracy += 1; democratization += 15; revenue += 1 if spd_r >= 30 ; budget += 3 if left_in_government == 1; expenses -= 2 if left_in_government == 1; budget -= 5; expenses += 5; workers_spd += 7*(1-dissent); capital_strike_progress += 1; works_councils += 1; renew_relation -= 5; coalition_dissent +=1 if in_grand_coalition; economic_growth += 0.1 if economic_growth < 3
 max-visits: 3
 
@@ -46,7 +46,7 @@ The Autocratic Rule of the 1% has been decimated by our actions. Alas, it has be
 @expand_councils_3
 title: A New Republic will be Born.
 subtitle: Create a new legislature alongside the Parliament based on the ideas of a council republic. This action will heavily alienate Renew and the EPP. 
-view-if: works_councils == 6 and ideology != "regulationist" and ideology != "redistributor" and ideology != "leftcons";
+view-if: works_councils == 6 and ideology != "regulationist" and ideology != "redistributor" and ideology != "leftcons"
 on-arrival: economic_democracy += 1; democratization += 20; radicalization += 20; workers_spd += 7*(1-dissent); capital_strike_progress += 1; works_councils += 1; girondins_dissent -= 6; girondins_strength += 8; renew_relation -= 30; epp_relation -= 15; left_relation += 20; coalition_dissent +=3 if in_grand_coalition; unemployed += 2 if unemployed > 5; workers += 2; economic_growth += 0.1 if economic_growth < 3
 max-visits: 1
 
