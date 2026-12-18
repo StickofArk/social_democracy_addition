@@ -28,6 +28,7 @@ choose-if: girondins_strength > neodemocrat_strength and girondins_strength > re
 on-arrival: ideology = "girondins"
 
 The Girondins win! Meanwhile, the accelerationists send us a pretty obscure meme with a sentence on it. 
+
 - @ultraleftgirondins: We are no longer revolutionaries.
   
 @ultraleftgirondins
