@@ -103,9 +103,9 @@ Q.weimar_coalition = Q.spd_r + Q.green_r + Q.epp_r;
 Q.grand_coalition = Q.spd_r + Q.epp_r + Q.green_r + Q.renew_r;
 Q.bourgeois_coalition = Q.green_r + Q.epp_r + Q.renew_r + Q.other_r;
 Q.center_right_coalition = Q.epp_r + Q.green_r + Q.renew_r + Q.other_r + Q.esn_r;
-Q.right_coalition = Q.epp_r + Q.renew_r + Q.other_r + Q.esn_r;
+Q.right_coalition = Q.epp_r + Q.renew_r + Q.esn_r;
 Q.far_right_coalition = Q.esn_r + Q.acc_r;
-Q.left_coalition = Q.spd_r + Q.left_r + Q.sapd_r;
+Q.left_coalition = Q.spd_r + Q.left_r;
 // this is an absurd concept lol
 Q.popular_front_coalition = Q.spd_r + Q.left_r + Q.epp_r + Q.green_r - 3 + Q.sapd_r;
 Q.anti_democratic_coalition = Q.left_r + Q.acc_r + Q.esn_r;
@@ -117,7 +117,7 @@ Q.hitler_right_coalition = Q.epp_r + Q.esn_r + Q.acc_r;
 Q.progressive_coalition = Q.spd_r + Q.left_r + Q.green_r + Q.sapd_r;
 
 if (Q.left_relation >= 30) {
-    Q.weimar_coalition += Q.sapd_r;
+    Q.weimar_coalition += Q.left_r;
 }
 
 Q.leverage = Q.spd_r;
@@ -275,26 +275,24 @@ go-to: coalition_menu
 
 {!<tr><td><div class="box" style='background-color:#FFD700'> </div> !} Renew: {!</td><td>!} [+ renew_r +]% {!</td><td>!} [+ str_change_renew +] {!</td></tr>!}
  
-{!<tr><td><div class="box" style='background-color:#a0a0a0'> </div> !} Others: {!</td><td>!} [+ other_r +] % {!</td><td>!} [+ str_change_other +] {!</td></tr>!}
-
 {!<tr><td><div class="box" style='background-color:#13517E'> </div> !} ESN: {!</td><td>!} [+ esn_r +]% {!</td><td>!} [+ str_change_esn +] {!</td></tr>!}
 
-{!<tr><td><div class="box" style='background-color:#954B00'> </div> !} ACC: {!</td><td>!} [+ acc_r +]% {!</td><td>!} [+ str_change_acc +] {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#000000'> </div> !} ACC: {!</td><td>!} [+ acc_r +]% {!</td><td>!} [+ str_change_acc +] {!</td></tr>!}
 {!</table>!}
 
 **Potential coalitions:**
 
 Weimar Coalition (S&D + EPP + Greens): [+ weimar_coalition +]%
 
-Grand Coalition (SPD + Z + Greens + DVP): [+ grand_coalition +]%
+Grand Coalition (S&D + EPP + Greens + Renew): [+ grand_coalition +]%
 
-Bourgeois Coalition (Z + BVP + Greens + DVP + Others): [+ bourgeois_coalition +]%
+Bourgeois Coalition (EPP + Greens + Renew): [+ bourgeois_coalition +]%
 
-Right-wing Coalition (Z + BVP + DVP + Others + DNVP): [+ right_coalition +]%
+Right-wing Coalition (EPP + Renew + ESN): [+ right_coalition +]%
 
-[? if nazi_urgency <= 1 and nsdap_r >= 15 : The rapid rise in NSDAP votes is extremely worrying. Many had believed that the party was moribund; now, some of us consider it to be the greatest threat to democracy in Germany. ?]
+[? if nazi_urgency <= 1 and acc_r >= 15 : The rapid rise in ACC votes is extremely worrying. Many had believed that the party was moribund; now, some of us consider it to be the greatest threat to democracy in Europa. ?]
 
-[? if anti_democratic_coalition >= 50 : Together, the anti-democratic KPD, DNVP, and NSDAP have a majority in the Reichstag. A stable governing majority will be almost impossible. ?]
+[? if anti_democratic_coalition >= 50 : Together, the anti-democratic ESN and ACC have a majority in the Reichstag. A stable governing majority will be almost impossible. ?]
 
 There are some potential coalition arrangements.
 
@@ -318,52 +316,29 @@ There are some potential coalition arrangements.
 title: S&D majority alone
 subtitle: S&D: [+ spd_r +]%
 view-if: spd_r >= 50
-on-arrival: chancellor = "Empty"; chancellor_party = "S&D"; spd_in_government = 1; in_sd_majority = 1; pro_republic += 5; foreign_minister_party = "S&D"; foreign_minister = "Breitscheid"; interior_minister_party = "S&D"; interior_minister = "Severing"; justice_minister_party = "S&D"; justice_minister = "Radbruch"; labor_minister_party = "S&D"; labor_minister = "Wissell"; reichswehr_minister_party = "S&D"; reichswehr_minister = "Leber"; economic_minister_party = "S&D"; economic_minister = "Schmidt"; finance_minister_party = "S&D"; finance_minister = "Hilferding"; agriculture_minister_party = "S&D"; agriculture_minister = "Baade"; army_loyalty -= 0.05; 
+on-arrival: chancellor = "Placeholder"; chancellor_party = "S&D"; spd_in_government = 1; in_sd_majority = 1; pro_republic += 5; foreign_minister_party = "S&D"; foreign_minister = "Breitscheid"; interior_minister_party = "S&D"; interior_minister = "Severing"; justice_minister_party = "S&D"; justice_minister = "Radbruch"; labor_minister_party = "S&D"; labor_minister = "Wissell"; reichswehr_minister_party = "S&D"; reichswehr_minister = "Leber"; economic_minister_party = "S&D"; economic_minister = "Schmidt"; finance_minister_party = "S&D"; finance_minister = "Hilferding"; agriculture_minister_party = "S&D"; agriculture_minister = "Baade"; army_loyalty -= 0.05; 
 achievement: majority_party
 
 Finally, the S&D can govern alone! The long and ardurous road has finally been trekked. We do not need to worry about coalition government; anything is possible. Our grassroots are estatic!
 
 Who should be chancellor?
 
-- @braun_majority_chancellor: Otto Braun for Chancellor.
-- @breitscheid_majority_chancellor: Rudolf Breitscheid for Chancellor.
-- @muller_majority_chancellor: Hermann Müller for Chancellor.
-- @wels_majority_chancellor: Otto Wels for Chancellor.
+- @john_democrat_majority_chancellor: John Democrat for Chancellor.
 
-@braun_majority_chancellor
+@john_democrat_majority_chancellor
 view-if: not historical_mode or not spd_prussia
-on-arrival: chancellor = "Braun"
+on-arrival: chancellor = "Democrat"
 
-[? if president == "Braun": Our experts have checked the constitution, and have discovered that there is no specific prohibition against the Chancellor also being the President (the President may not be a member of the Reichstag; there is no law saying that the Chancellor must be a member of the Reichstag). Thus, we have Chancellor-President Otto Braun. ?]
-[? if president != "Braun": Otto Braun has become chancellor of the S&D majority. ?]
-
-@breitscheid_majority_chancellor
-on-arrival: chancellor = "Breitscheid"
-
-Rudolf Breitscheid has become chancellor of the S&D majority.
-
-@muller_majority_chancellor
-view-if: muller_dead = 0
-on-arrival: chancellor = "Müller"
-
-Hermann Müller has become chancellor of the S&D majority.
-
-@wels_majority_chancellor
-view-if: muller_dead = 1
-on-arrival: chancellor = "Wels"
-
-Otto Wels has become chancellor of the S&D majority.
-
-# TODO: Otto Wels should be able to be chancellor of a Grand Coalition, Weimar Coalition, or S&D majority after Müller dies.
+John Democrat is Chancellor now.
 
 @weimar_coalition
 title: We can form a Weimar Coalition.
-subtitle: S&D + Z + Greens [? if sapd_formed and kpd_relation >= 30 : + SAPD toleration ?] ([+ weimar_coalition +]%)
+subtitle: S&D + EPP + Greens [? if sapd_formed and left_relation >= 30 : + Left toleration ?] ([+ weimar_coalition +]%)
 view-if: weimar_coalition >= 50
-on-arrival: leverage += 5; leverage += 5 if z_party_leader == "Joos"; in_weimar_coalition = 1; spd_in_government = 1; in_popular_front = 0; in_left_front = 0; foreign_minister_party = "Z"; interior_minister_party = "Z"; justice_minister_party = ddp_name; labor_minister_party = "Z"; reichswehr_minister_party = "I"; economic_minister_party = ddp_name; finance_minister_party = "Z"; agriculture_minister_party = "Z"; foreign_minister = "Wirth"; interior_minister = "Wirth"; justice_minister = "Koch-Weser"; labor_minister = "Stegerwald"; reichswehr_minister = "Groener"; economic_minister = "Dietrich"; finance_minister = "Köhler"; agriculture_minister = "Hermes";
+on-arrival: leverage += 5; leverage += 5 if epp_party_leader == "Joos"; in_weimar_coalition = 1; spd_in_government = 1; in_popular_front = 0; in_left_front = 0; foreign_minister_party = "EPP"; interior_minister_party = "EPP"; justice_minister_party = ddp_name; labor_minister_party = "EPP"; reichswehr_minister_party = "I"; economic_minister_party = ddp_name; finance_minister_party = "EPP"; agriculture_minister_party = "EPP"; foreign_minister = "Wirth"; interior_minister = "Wirth"; justice_minister = "Koch-Weser"; labor_minister = "Stegerwald"; reichswehr_minister = "Groener"; economic_minister = "Dietrich"; finance_minister = "Köhler"; agriculture_minister = "Hermes";
 achievement: weimar_coalition
 
-We have enough votes to form a "Weimar Coalition" government consisting of the S&D, EPP and Greens! Hopefully the EPP will not be too harsh on our policies.
+We have enough votes to form a "Weimar Coalition" government consisting of the S&D, EPP and Greens! Hopefully the EPP will not be too harsh on our policies, however the Left toleration's has given us power to enact change.
 
 Who should be the chancellor?
 
@@ -376,7 +351,7 @@ Who should be the chancellor?
 
 @breitscheid_coalition_chancellor
 title: Rudolf Breitscheid for Chancellor
-subtitle: Breitscheid is viewed as friendlier towards the left of the SPD.
+subtitle: Breitscheid is viewed as friendlier towards the left of the S&D.
 view-if: year >= 1930
 on-arrival: chancellor = "Breitscheid"; chancellor_party = "S&D";
 go-to: ministries
@@ -386,8 +361,8 @@ Rudolf Breitscheid has been appointed chancellor.
 
 @popular_front_coalition
 title: A new "Popular Front" coalition?
-subtitle: SPD + KPD + Z + [+ ddp_name +]  [? if sapd_formed: + SAPD ?]([+ popular_front_coalition +]%)
-unavailable-subtitle: SPD + KPD + Z + [+ ddp_name +] [? if sapd_formed: + SAPD ?]([+ popular_front_coalition +]%) - [? if ((kpd_relation < 65 and kpd_party_leader == "Thälmann") or (kpd_relation < 45 and kpd_party_leader == "Conciliators")): We do not have good enough relations with the KPD. ?][? if (z_relation < 45 and z_party_leader == "Joos") or (z_relation < 65 and z_party_leader != "Joos" and kpd_party_leader != "Conciliators") or (z_relation < 55 and z_party_leader != "Joos" and kpd_party_leader == "Conciliators"): We do not have good enough relations with the Center Party. ?][? if communist_coalition < 3 : The Communists are unwilling to compromise at all. ?]
+subtitle: S&D + Left + EPP + Greens ([+ popular_front_coalition +]%)
+unavailable-subtitle: SPD + Left + EPP + Greens [? if sapd_formed: + SAPD ?]([+ popular_front_coalition +]%) - [? if ((kpd_relation < 65 and kpd_party_leader == "Thälmann") or (kpd_relation < 45 and kpd_party_leader == "Conciliators")): We do not have good enough relations with the Left. ?][? if (epp_relation < 45 and epp_party_leader == "Joos") or (epp_relation < 65 and z_party_leader != "Joos" and kpd_party_leader != "Conciliators") or (epp_relation < 55 and z_party_leader != "Joos" and kpd_party_leader == "Conciliators"): We do not have good enough relations with the Center Party. ?][? if communist_coalition < 3 : The Communists are unwilling to compromise at all. ?]
 view-if: popular_front_coalition >= 50
 choose-if: (((kpd_relation >= 65 and kpd_party_leader == "Thälmann") or (kpd_relation >= 45 and kpd_party_leader == "Conciliators")) and ((z_relation >= 45 and z_party_leader == "Joos") or (z_relation >= 65 and z_party_leader != "Joos" and kpd_party_leader != "Conciliators") or (z_relation >= 55 and z_party_leader != "Joos" and kpd_party_leader == "Conciliators")) and ddp_relation >= 50 and communist_coalition >= 3) or (z_party_leader == "Joos" and kpd_party_leader == "Conciliators" and z_relation >= 30 and kpd_relation >= 30)
 
@@ -591,11 +566,11 @@ In response to the KPD's entrance into the government, the right-wing immediatel
 @right_coalition
 title: Refuse to form a government, so that a right-wing coalition may be formed.
 subtitle: EPP + Renew + ESN + Others ([+ right_coalition +]%)
-unavailable-subtitle: The DNVP is not interested in a coalition with the Center.
+unavailable-subtitle: The ESN is not interested in a coalition with the EPP and Renew.
 view-if: right_coalition >= 50
-choose-if: year < 1929
+choose-if: year < 2070
 
-There are enough votes for a right-wing coalition of the Center (+ BVP), DVP, DNVP, and minor conservative parties. [? if largest_party == "S&D": However, this will be seen as abdicating responsibility for government, as we are the largest party. ?]
+There are enough votes for a right-wing coalition of the EPP, Renew, and ESN. [? if largest_party == "S&D": However, this will be seen as abdicating responsibility for government, as we are the largest party. ?]
 
 - @right_coalition_sure: Yes, we will abdicate our responsibility for government formation, and let a right-wing coalition take power.
 - @grand_coalition: Actually, we wish to form a grand coalition after all.
