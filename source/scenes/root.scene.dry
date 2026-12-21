@@ -243,6 +243,9 @@ Q.unemployed_qol = 10;
 Q.old_middle_qol = 80;
 Q.new_middle_qol = 60;
 
+Q.ubs = 0;
+
+
 Q.classes = ['workers', 'old_middle', 'new_middle', 'rural', 'unemployed', 'christians'];
 Q.parties = ['spd', 'left', 'epp', 'green', 'renew', 'esn', 'acc', 'other'];
 
