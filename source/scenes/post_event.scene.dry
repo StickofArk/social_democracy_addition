@@ -200,7 +200,35 @@ if (Q.month_actions >= 1) {
     if (Q.economic_growth >= 12) {
         Q.economic_growth -= 0.3;
     }
+    
+    // expenses cause inflation
+    if (Q.expenses >= 40){
+        Q.inflation += 0.1
+    }
+    if (Q.expenses >= 50){
+        Q.inflation += 0.2
+        }
+    if (Q.expenses >= 60){
+        Q.inflation += 0.3
+        }
 
+    if (Q.accelerationism >= 10){
+        Q.old_middle_acc += 0.1
+        }
+    if (Q.accelerationism >= 20){
+        Q.rural_acc += 0.1
+        }
+    if (Q.accelerationism >= 30){
+        Q.unemployed_acc += 0.1
+        }
+    if (Q.accelerationism >= 40){
+        Q.new_middle_acc += 0.1
+        }
+    if (Q.accelerationism >= 50){
+        Q.workers_acc += 0.1
+        Q.christians_acc += 0.1
+        }
+        
     if (Q.delegate >= 1){
         Q.resources += 1;
     }
