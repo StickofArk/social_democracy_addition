@@ -63,7 +63,7 @@ Of course, conservatives and the far right accuse us of "degeneracy".
 
 @therapy
 subtitle: We can introduce minorities to proper therapy channels, in order for them to vent easier.
-unavailble-subtitle: We need to do more for minorities.
+unavailable-subtitle: We need to do more for minorities.
 view-if: homosexual_rights == 3
 choose-if: progressive_coalition >= 50
 on-arrival: homosexual_rights += 1; epp_relation -= 2; left_relation += 4*(1-dissent); green_relation += 4*(1-dissent); centralization_dissent += 10 if centralization_dissent >= 30
@@ -76,7 +76,7 @@ We have gotten more people onto therapy. While the amount of people suffering th
 
 @roma
 subtitle: Let's try to integrate every ethnic group, despite vicious threats of the ESN. -4 budget
-unavailble-subtitle: We need to do more for minorities.
+unavailable-subtitle: We need to do more for minorities.
 view-if: homosexual_rights == 4
 choose-if: progressive_coalition >= 50 and budget >= 0
 on-arrival: budget -= 4; homosexual_rights += 1; epp_relation -= 5; renew_relation -= 3; centralization_dissent += 10 if centralization_dissent >= 30
