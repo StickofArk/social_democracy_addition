@@ -1,35 +1,39 @@
-title: Homosexual Rights
+title: Minority Rights
 new-page: true
 is-card: true
 card-image: img/hirschfeld.jpg
 frequency: 25
-max-visits: 3
-view-if: spd_in_government == 1 and (progressive_coalition >= 50) and chancellor_party == "SPD" and homosexual_rights_timer == 0 and homosexual_rights < 3
+max-visits: 5
+view-if: spd_in_government == 1 and (progressive_coalition >= 50) and culture_minister == "S&D" and homosexual_rights_timer == 0 and homosexual_rights < 5
 on-arrival: homosexual_rights_timer += 11; month_actions += 1
 tags: govt_affairs, cabinet
 
-= Homosexual Rights
+= Minority Rights
 
-There is a constellation of different groups that have grown up around divergences in gender and sexuality, including homosexuals, lesbians, transsexuals, transvestites, inverts, etc. Our party's policy is to support their right to live freely and free from persecution; Magnus Hirschfeld, the founder of the Institut für Sexualwissenschaft, is a member of our party and a major advocate for homosexual rights. 
+There is a network of disenfranchised people with differences in thought, gender, sexuality, or ability. Our previous attempts to help communities like the LGBTQ+ have led to backlash. How exactly should we solve this?
 
-- @repeal_175: Repeal Paragraph 175.
+[? if ideology == "leftcons": Such deviants much be integrated into society, after all. ?][? if ideology == "regulationist": And we will always support them, even if the workers may disagree. ?]
+
+- @medicine: Provide more medical care for the minorities.
 - @reform_183: Reform Paragraph 183.
 - @change_sex: Create a legal process for changing sex.
+- @therapy: Offer resources for therapy.
+- @roma: Try to get rid of the bias surrounding {!<span class="tooltip-text" title="A dispersed, oppressed people who are also called thieves and stealers across Europa.">Roma</span>!} and {!<span class="tooltip-text" title="Both Jews and Palestinians are seen as warmongers who "nuked" the lands of the other into oblivion.">Cannanites</span>!}. 
 - @return: Do not enact any changes for now.
 - @easy_discard
 - @cancel_advisor_action
 
 # economic growth due to gay tourism, and creating a new economic niche for the gay populace.
 
-@repeal_175
-subtitle: Paragraph 175 currently criminalizes homosexual acts. We can pass a law to change that.
-unavailable-subtitle: We do not have majority support for this policy.
+@medicine
+subtitle: +5 expenses.
+unavailable-subtitle: We do not have majority support for this policy. That, or we are broke. [? if ideology == "leftcons": Our loyalties lie to the working class. ?]
 view-if: repealed_175 == 0
-choose-if: progressive_coalition >= 50 
-on-arrival: repealed_175 = 1; homosexual_rights += 1; z_relation -= 5; kpd_relation += 4*(1-dissent); ddp_relation += 4*(1-dissent); coalition_dissent += 1 if (in_grand_coalition or in_weimar_coalition); catholics_spd -= 4; economic_growth += 0.1;
+choose-if: progressive_coalition >= 50 and budget > 0 and ideology != "leftcons"
+on-arrival: repealed_175 = 1; homosexual_rights += 1; epp_relation -= 5; leftcons_dissent += 5; left_relation += 4*(1-dissent); green_relation += 4*(1-dissent); coalition_dissent += 1 if (in_grand_coalition or in_weimar_coalition); catholics_spd -= 4; economic_growth += 0.1;
 audio: shuffle music/1928_1933/Das_lila_lied_normalized.mp3
 
-Together with the progressives in the KPD and [+ ddp_name +], we have effectively decriminalized homosexual sex in Germany. Persecution of homosexuals for their private acts will stop, as long as the police are loyal to the republic.
+Together with the progressives in the Left and Greens, we have essentially provided medical care for those previously unable to recieve it. Of course, that is assuming we have fixed our healthcare system.
 
 Of course, conservatives and the far right accuse us of "degeneracy".
 
@@ -56,3 +60,29 @@ audio: shuffle music/1928_1933/Das_lila_lied_normalized.mp3
 We have passed a bill to allow legal recognition of transsexual and transvestite individuals as the sex in which they live, and allow them to change their name, dress as they wish without police persecution, and undergo medical treatment.
 
 Of course, conservatives and the far right accuse us of "degeneracy".
+
+@therapy
+subtitle: We can introduce minorities to proper therapy channels, in order for them to vent easier.
+unavailble-subtitle: We need to do more for minorities.
+view-if: homosexual_rights == 3
+choose-if: progressive_coalition >= 50
+on-arrival: homosexual_rights += 1; epp_relation -= 2; left_relation += 4*(1-dissent); green_relation += 4*(1-dissent); centralization_dissent += 10 if centralization_dissent >= 30
+
+We have gotten more people onto therapy. While the amount of people suffering through dysphoria has noticably dipped, many novice therapists feel as if they suffer from trauma dumping. Perhaps with time this too, will lessen.
+
+[? if ideology == "regulationist": Luckily, our connections to the LGBTQ+ community have given therapists ways to understand them without feeling overwhelmed. ?]
+
+[? if centralization_dissent >= 30: Our party is growing sick of minorities, the leftcons especially. Given the future struggle, perhaps we should have taken a break. ?]  
+
+@roma
+subtitle: Let's try to integrate every ethnic group, despite vicious threats of the ESN. -4 budget
+unavailble-subtitle: We need to do more for minorities.
+view-if: homosexual_rights == 4
+choose-if: progressive_coalition >= 50 and budget >= 0
+on-arrival: budget -= 4; homosexual_rights += 1; epp_relation -= 5; renew_relation -= 3; centralization_dissent += 10 if centralization_dissent >= 30
+
+We have put a variety of posters, reports, and studies trying to dispel the bias against Roma and Cannanites. While there was some major controversies, the LGBTQ+ community stepped in to defend them.
+
+While we have managed to stop the Roma and Cannanites from being oppressed, it appears to be due to the accelerationists. [? if ideology == "girondins": One day, we will liberate {!<span class="tooltip-text" title="The accelerationists played one of the most cruel tricks, getting both populations by majority vote to accept genociding the other. Thankfully, the state government of Turkiye managed to evacuate as many civilians before the bombs dropped.">Cannan</span>!}. 
+
+
