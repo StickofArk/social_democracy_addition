@@ -24,7 +24,7 @@ The Judiciary is one of the most conservative forces of the government. Many of 
 @payraise
 subtitle: +10 expenses
 unavailable-subtitle: We are in debt.
-choose-if: budget < 0
+choose-if: budget > 0
 on-arrival: expenses += 10; coalition_dissent -=1; workers_spd += 3*(1-dissent); judicial_reform += 2; pro_republic += 3*(1-dissent)
 
 We raise the pay of all those working in the ministry of justice. As a result, cases go by smoother.
@@ -38,6 +38,7 @@ on-arrival: budget -= 5; coalition_dissent += 1 if in_grand_coalition == 1; work
 We give a bonus to all the judges and underlings who have tried people fairly. With how swamped the courts are, this has improved efficiency. 
 
 @minor_reforms
+subtitle: I don't think a paragraph can save them from the endless bureaucracy.
 on-arrival: workers_spd += 3*(1-dissent) if democratization >= 30; pro_republic += 3*(1-dissent); judiciary_timer += 6
 
 We ask the judges to simply judge better. That doesn't work, of course, but our suddent intrusion into the courts has gotten some corrupt judges to hesitate.
