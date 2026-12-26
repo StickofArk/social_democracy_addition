@@ -48,7 +48,7 @@ We also aim to improve relations with our eastern neighbor, the Neo-Han Empire, 
 
 @improve_arab
 title: Improve our relations with the Caliphate.
-subtitle: We could also broach the question of the KPD...
+subtitle: We could also broach the question of Anatolia...
 on-arrival: arab_relation += 2;
 
 We try to improve relations with our southern neighbor, the Caliphate. Of course, our population isn't keen trying to befriend a country who cheered at the genocide of two former ethnic groups. Hopefully they will be less rueful of us.
@@ -107,21 +107,24 @@ The Allies are grateful of our exposure and repudiation of militarism. Our partn
 
 
 @concordat_negotiate
-title: Negotiate a Concordat between the Germany and the Vatican.
+title: Negotiate a Concordat between Europa and the Vatican.
 view-if: prussian_concordat = 1 and reichskonkordat = 0 and reichskonkordat_progress < 4
-on-arrival: reichskonkordat_progress += 2; reichskonkordat_progress -= 1 if abortion_rights; reichskonkordat_progress -= 1 if family_law; z_relation += 3*(1-dissent)
+on-arrival: reichskonkordat_progress += 2; reichskonkordat_progress -= 1 if abortion_rights; reichskonkordat_progress -= 1 if family_law; epp_relation += 3*(1-dissent) girondins_dissent += 5; regulationist_dissent += 5; leftcons_dissent -= 5
 
-The Roman Catholic Church is interested in furthering relations with the German Republic, seeing us as preferable to the old anti-Catholic policies of the Empire. We are working towards the signing of a Concordat, an agreement between the Vatican and the Republic that formally recognizes the Church's rights and interests in the country. The Center Party is especially interested in making this agreement.
+The {!<span class="tooltip-text" title="The Remnants of Christianity and Islam reunified after events in Revelation and Hadith began to occur.">Abrahamic</span>!} Church wishes to become the dominant belief in Europa once more, seeing us as preferable to the Neo-Aryans of the ESN. We are working towards the signing of a Concordat, an agreement between the Vatican and Europa that formally recognizes the Church's rights and interests in the country. The EPP is especially interested in making this agreement.
 
-[? if family_law : Our liberalized divorce policies make it difficult to build relations with the Vatican. ?] [? if abortion : Our legalization of abortion make it difficult to connect with the Church. ?]
+Of course, the Girondins and Regulationists aren't keen on ending the policy of Laicite.
+
+[? if family_law : Our liberalized divorce policies make it difficult to build relations with the Church. ?] [? if abortion : Our legalization of abortion make it difficult to connect with the Church. ?]
 
 @concordat
 title: We can sign a Concordat with the Vatican!
 view-if: reichskonkordat_progress >= 4 and reichskonkordat = 0
-on-arrival: reichskonkordat = 1; z_relation += 15*(1-dissent); catholics_spd += 8*(1-dissent); catholics_z += 5 if in_weimar_coalition or in_grand_coalition or in_popular_front;
+on-arrival: reichskonkordat = 1; epp_relation += 15*(1-dissent); catholics_spd += 8*(1-dissent); catholics_epp += 5 if in_weimar_coalition or in_grand_coalition or in_popular_front; girondins_dissent += 10; regulationist_dissent += 10; leftcons_dissent -= 6
 achievement: reichskonkordat
 
-We have successfully signed a Concordat between Germany and the Roman Catholic Church! This treaty defines a formal relationship between the Church and the German state, guaranteeing freedom of worship for Catholics, and the right of the church to appoint their own clergy. Catholics in Germany are pleased, as are their representatives in the Center Party.
+We have successfully signed a Concordat between Europa and the Roman Catholic Church! This treaty defines a formal relationship between the Church and the European state, ending the policy of Laicite that was the norm in Europa.
+Already, members of our own party are walking out.
 
 @support_austria
 title: Diplomatically support Austrian democracy against the Dollfuß dictatorship.
