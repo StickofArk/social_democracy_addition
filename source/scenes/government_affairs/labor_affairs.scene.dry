@@ -19,19 +19,19 @@ Automation is heavy within our society, which leads to more of our population be
 
 @support_labor
 subtitle: The best choice, but can our economy survive?
-on-arrival: leftcons_strength += 5; leftcons_dissent -= 5; left_dissent -= 5; workers_spd += 6*(1-dissent); coalition_dissent += 1; renew_relation -= 4; epp_relation -= 3; capital_strike_progress += 1 if renew_relation <= 30; capital_strike_progress += 1 if unemployed > 15; capital_strike_progress += 1 if unemployed > 24; labor_goal_completed += 1; inflation += 0.1; pro_labor += 1; strike_term_seen += 1; economic_growth -= 0.1;
+on-arrival: economic_growth -= 0.5; leftcons_strength += 5; leftcons_dissent -= 5; left_dissent -= 5; workers_spd += 6*(1-dissent); coalition_dissent += 1; renew_relation -= 4; epp_relation -= 3; capital_strike_progress += 1 if renew_relation <= 30; capital_strike_progress += 1 if unemployed > 15; capital_strike_progress += 1 if unemployed > 24; labor_goal_completed += 1; inflation += 0.1; pro_labor += 1; strike_term_seen += 1; economic_growth -= 0.1;
 
 Supporting labor is always popular in the S&D, although the EPP and Renew represent employers. At least the leftcons seemed pleased.
 
 @support_employers
 subtitle: Surprisingly, both the Regulationists and Girondins agree.
-on-arrival: girondins_strength += 3; regulationist_strength += 3; leftcons_dissent += 8; workers_spd -= 3; coalition_dissent -= 1 if coalition_dissent > 0; renew_relation += 5; epp_relation += 5; workers_left += 3; kpd_coalition_dissent += 1; left_relation -= 8; capital_strike_progress -= 1 if capital_strike_progress > 1; capital_strike_progress -= 1 if capital_strike_progress > 8; pro_labor -= 1; strike_term_seen += 1
+on-arrival: economic_growth += 0.5; accelerationism += 5; girondins_strength += 3; regulationist_strength += 3; leftcons_dissent += 8; workers_spd -= 3; coalition_dissent -= 1 if coalition_dissent > 0; renew_relation += 5; epp_relation += 5; workers_left += 3; kpd_coalition_dissent += 1; left_relation -= 8; capital_strike_progress -= 1 if capital_strike_progress > 1; capital_strike_progress -= 1 if capital_strike_progress > 8; pro_labor -= 1; strike_term_seen += 1
 
 The amount of mental gymnastics needed to support poisoned water is surprisingly little, and the leftcons think we've all gone crazy.
 
 @balance
 subtitle: Regulate the data centers. Why haven't we thought of this before?
-on-arrival: labor_dissent += 4; workers_spd -= 2; kpd_coalition_dissent += 1; left_relation -= 5; strike_term_seen += 1
+on-arrival: leftcons_dissent += 2; workers_spd -= 2; kpd_coalition_dissent += 1; left_relation -= 5; strike_term_seen += 1
 
 Many workers are unhappy at how the companies found hundreds of loopholes, but at least {!<span class="tooltip-text" title="A more moderate of form of redlining, the former which prevented many from recieving aid to due to where they lived.">pink-lining</span>!} isn't as severe as it's predecessor.
 
