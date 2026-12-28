@@ -3,37 +3,37 @@ new-page: true
 is-card: true
 tags: govt_affairs, cabinet
 on-arrival: labor_affairs_timer = 6; month_actions += 1; labor_affairs_seen = 1
-view-if: spd_in_government = 1 and labor_minister_party = "SPD" and labor_affairs_timer = 0 and strike_term_seen = 0
+view-if: spd_in_government = 1 and labor_minister_party = "S&D" and labor_affairs_timer = 0 and strike_term_seen = 0
 card-image: img/portraits/WissellRudolf.jpg
 #subtitle: Addressing labor unrest and strikes.
 
 = Labor Affairs
 
-The industrial Ruhr region is aflame with labor unrest. The employers have started a major lockout to force the workers to take more cuts to wages and benefits.  There is a need for the Labor Ministry to arbitrate in conflicts between employers and workers.
+Automation is heavy within our society, which leads to more of our population being unemployed. Despite Europa's efforts, money within automated companies appears to concentrate in something. Our population has thus bombed multiple data centers. It is clear that only the labor ministry could sort this headache out. Who should we support?
 
-- @support_labor: Support labor in their demands.
-- @support_employers: Support the employers in their demands.
-- @balance: Try to strike a compromise between the sides.
+- @support_labor: Support the workers from automation by decommissioning data centers.
+- @support_employers: Support the AI and flock cameras in their technological accelerationism.
+- @balance: Try to appease both sides, surely that would work.
 - @easy_discard
 #- @cancel_advisor_action
 
 @support_labor
-subtitle: Popular among the workers, this will alienate the bourgeoisie.
-on-arrival: labor_strength += 5; labor_dissent -= 5; left_dissent -= 5; workers_spd += 6*(1-dissent); coalition_dissent += 1; dvp_relation -= 4; capital_strike_progress += 1 if dvp_relation <= 30; capital_strike_progress += 1 if unemployed > 15; capital_strike_progress += 1 if unemployed > 24; labor_goal_completed += 1; inflation += 0.1; pro_labor += 1; strike_term_seen += 1; economic_growth -= 0.1;
+subtitle: The best choice, but can our economy survive?
+on-arrival: leftcons_strength += 5; leftcons_dissent -= 5; left_dissent -= 5; workers_spd += 6*(1-dissent); coalition_dissent += 1; renew_relation -= 4; epp_relation -= 3; capital_strike_progress += 1 if renew_relation <= 30; capital_strike_progress += 1 if unemployed > 15; capital_strike_progress += 1 if unemployed > 24; labor_goal_completed += 1; inflation += 0.1; pro_labor += 1; strike_term_seen += 1; economic_growth -= 0.1;
 
-Supporting labor is always popular in the SPD, although many of our coalition partners represent employers, and they are less enthused.
+Supporting labor is always popular in the S&D, although the EPP and Renew represent employers. At least the leftcons seemed pleased.
 
 @support_employers
-subtitle: Popular among the bourgeoisie, much less so among the workers.
-on-arrival: labor_dissent += 8; workers_spd -= 3; coalition_dissent -= 1 if coalition_dissent > 0; dvp_relation += 5; z_relation += 5; workers_kpd += 3; kpd_coalition_dissent += 1; kpd_relation -= 8; capital_strike_progress -= 1 if capital_strike_progress > 1; capital_strike_progress -= 1 if capital_strike_progress > 8; pro_labor -= 1; strike_term_seen += 1
+subtitle: Surprisingly, both the Regulationists and Girondins agree.
+on-arrival: girondins_strength += 3; regulationist_strength += 3; leftcons_dissent += 8; workers_spd -= 3; coalition_dissent -= 1 if coalition_dissent > 0; renew_relation += 5; epp_relation += 5; workers_left += 3; kpd_coalition_dissent += 1; left_relation -= 8; capital_strike_progress -= 1 if capital_strike_progress > 1; capital_strike_progress -= 1 if capital_strike_progress > 8; pro_labor -= 1; strike_term_seen += 1
 
-The more radical workers despise our suppression of their strikes, recalling the days of Friedrich Ebert.
+The amount of mental gymnastics needed to support poisoned water is surprisingly little, and the leftcons think we've all gone crazy.
 
 @balance
-subtitle: Both sides need to share the pain in the current crisis.
-on-arrival: labor_dissent += 4; workers_spd -= 2; kpd_coalition_dissent += 1; kpd_relation -= 5; strike_term_seen += 1
+subtitle: Regulate the data centers. Why haven't we thought of this before?
+on-arrival: labor_dissent += 4; workers_spd -= 2; kpd_coalition_dissent += 1; left_relation -= 5; strike_term_seen += 1
 
-Many workers are unhappy at our compromises, but they will learn to accept that we are all in a shared struggle against economic forces.
+Many workers are unhappy at how the companies found hundreds of loopholes, but at least {!<span class="tooltip-text" title="A more moderate of form of redlining, the former which prevented many from recieving aid to due to where they lived.">pink-lining</span>!} isn't as severe as it's predecessor.
 
 
 
