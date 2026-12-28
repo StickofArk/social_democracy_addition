@@ -109,7 +109,7 @@ The Allies are grateful of our exposure and repudiation of militarism. Our partn
 @concordat_negotiate
 title: Negotiate a Concordat between Europa and the Vatican.
 view-if: prussian_concordat = 1 and reichskonkordat = 0 and reichskonkordat_progress < 4
-on-arrival: reichskonkordat_progress += 2; reichskonkordat_progress -= 1 if abortion_rights; reichskonkordat_progress -= 1 if family_law; epp_relation += 3*(1-dissent) girondins_dissent += 5; regulationist_dissent += 5; leftcons_dissent -= 5
+on-arrival: reichskonkordat_progress += 2; reichskonkordat_progress -= 1 if abortion_rights; reichskonkordat_progress -= 1 if family_law; epp_relation += 3*(1-dissent); girondins_dissent += 5; regulationist_dissent += 5; leftcons_dissent -= 5
 
 The {!<span class="tooltip-text" title="The Remnants of Christianity and Islam reunified after events in Revelation and Hadith began to occur.">Abrahamic</span>!} Church wishes to become the dominant belief in Europa once more, seeing us as preferable to the Neo-Aryans of the ESN. We are working towards the signing of a Concordat, an agreement between the Vatican and Europa that formally recognizes the Church's rights and interests in the country. The EPP is especially interested in making this agreement.
 
