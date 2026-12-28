@@ -3,7 +3,7 @@ new-page: true
 is-card: true
 on-arrival: agricultural_policy_timer += 6; month_actions += 1
 view-if: spd_in_government and agricultural_policy_timer == 0 and sustainability_minister_party == "S&D"
-card-image: img/portraits/BaadeFritz.jpg
+card-image: img/Green_New_Deal.png
 tags: govt_affairs, cabinet
 #subtitle: Issues of farmer financing, grain purchasing, and land reform.
 
