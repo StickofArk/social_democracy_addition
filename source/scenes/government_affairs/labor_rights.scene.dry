@@ -49,6 +49,12 @@ on-arrival: expenses += 10; workers_safety += 1; labor_dissent -= 5; labor_stren
 
 The Labor Ministry works on developing and enforcing new legislation which will allows families to benefit from the government, even with higher wages. [? if workers_safety >= 3 : The 1% protests that we are giving them too many strings. Much as our party hates them, the economy is starting to dip. ?]
 
+@inflation
+subtitle: Such a dangerous action.
+on-arrival: expenses += 15; worker_qol += 10; workers_spd += 10
+
+This all but secures the loyalty of the working class, but... It's so expensive.
+
 @unemployment_insurance
 view-if: unemployed >= unemployment_insurance_threshold + 4
 subtitle: With increasing unemployment, we must find new ways to fund our signature program.
