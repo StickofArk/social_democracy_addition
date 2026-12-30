@@ -237,11 +237,11 @@ Our Relations with Other Parties due to Our {!<span class="tooltip-text" title="
 
 = Welfare: {!<span class="mission-progress">!}[+ welfare : coopprogress +]{!</span>!}
 
-= {!<span class="tooltip-text" title="Universal Basic Services">UBS</span>!}: {!<span class="mission-progress">!}[+ ubs : progress +]{!</span>!}
+[? if ideology == "redistributor": = {!<span class="tooltip-text" title="Universal Basic Services">UBS</span>!}: {!<span class="mission-progress">!}[+ ubs : progress +]{!</span>!} ?]
 
-= Homosexual Rights: {!<span class="mission-progress">!}[+ homosexual_rights : coopprogress +]{!</span>!}
+[? if ideology == "regulationist": = Homosexual Rights: {!<span class="mission-progress">!}[+ homosexual_rights : coopprogress +]{!</span>!} ?]
 
-= Proportion of Workers: {!<span class="mission-progress">!}[+ workers : progress +]{!</span>!}
+[? if ideology == "girondins": = Proportion of Workers: {!<span class="mission-progress">!}[+ workers : progress +]{!</span>!} ?]
 
 
 
