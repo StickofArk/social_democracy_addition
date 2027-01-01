@@ -504,6 +504,7 @@ Q.timers = ['advisor_action', 'confronting_nazis', 'crisis_program',
             'dealing_with_toleration',
             'constitutional_reform', 'labor_rights',
             'education_science', 'curriculum',
+            'technology_policy',
             // events
             'emergency_cuts', 'unemployment_insurance',
             'csp_ban', 'rl_ban', 'papen_chancellor',
@@ -553,6 +554,7 @@ Q.war_guilt_timer = 0;
 Q.womens_rights_timer = 0;
 Q.homosexual_rights_timer = 0;
 Q.economic_democracy_timer = 0;
+Q.technology_policy_timer = 0;
 Q.coalition_affairs_timer = 0;
 // event timers
 Q.emergency_cuts_timer = 0;
