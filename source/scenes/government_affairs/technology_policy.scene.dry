@@ -1,0 +1,40 @@
+title: Technology Policy
+new-page: true
+is-card: true
+view-if: spd_in_government and technology_minister_party = "S&D" and technology_policy_timer = 0
+on-arrival: technology_policy_timer += 8; month_actions += 1
+card-image: img/portraits/EinsteinAlbert.jpg
+tags: govt_affairs, cabinet
+
+
+- @kwg
+- @applied
+- @medical
+- @cut_funding
+- @ed_menu: Do not increase research funding.
+- @cancel_advisor_action
+
+@kwg
+title: Fund the Kaiser Wilhelm Society for basic scientific research.
+subtitle: -1 budget
+choose-if: budget >= 1
+on-arrival: budget -= 1; science += 1; kwg_research += 1; economic_growth += 0.3 if economic_growth <= 8; new_middle_spd += 5*(1-dissent); ddp_relation += 5*(1-dissent); unemployed -= 0.2 if unemployed >= 4; west_relation += 1; science_funding += 1
+
+The Kaiser Wilhelm Society is one of the most respected scientific research institutions in the world, with physicist Albert Einstein as its most famous employee. Our research program is to provide the Society with additional resources to hire and train scientists and conduct fundamental research, based on the scientists' own interests.
+
+@applied
+title: Fund applied research in economically useful technologies.
+subtitle: -1 budget
+choose-if: budget >= 1
+on-arrival: budget -= 1; science += 1; applied_research += 1; economic_growth += 0.5 if economic_growth <= 8 and applied_research <= 1; economic_growth += 3 if applied_research > 1; new_middle_spd += 5*(1-dissent); workers_spd += 3*(1-dissent); ddp_relation += 5*(1-dissent); unemployed -= 0.5 if unemployed >= 4; capital_strike_progress -= 1 if capital_strike_progress > 1; science_funding += 1
+
+Our research program focuses on collaborating with industry to develop useful technologies, creating new research institutions for applied science. This collaboration is focused on economic growth and development.
+
+
+@medical
+title: Fund biomedical research at the hospitals and medical schools.
+subtitle: -1 budget
+choose-if: budget >= 1
+on-arrival: budget -= 1; science += 1; medical_research += 1; economic_growth += 0.4 if economic_growth <= 8; new_middle_spd += 5*(1-dissent); workers_spd += 3*(1-dissent); ddp_relation += 5*(1-dissent); unemployed -= 0.2 if unemployed >= 4; science_funding += 1
+
+Our research program focuses on medical research to improve the treatment of diseases and public health. [? if change_sex: Some of our medical advancements include new methods for sex change surgery and hormone therapy for transsexual individuals. ?]
