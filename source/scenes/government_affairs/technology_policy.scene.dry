@@ -6,6 +6,9 @@ on-arrival: technology_policy_timer += 8; month_actions += 1
 card-image: img/portraits/EinsteinAlbert.jpg
 tags: govt_affairs, cabinet
 
+= Policies of Technology
+
+New inventions are always a boom to our society, and a bane as well. As long as the accelerationists aren't too popular, our scientific research should be mostly unharmed. 
 
 - @kwg
 - @applied
@@ -38,3 +41,13 @@ choose-if: budget >= 1
 on-arrival: budget -= 1; science += 1; medical_research += 1; economic_growth += 0.4 if economic_growth <= 8; new_middle_spd += 5*(1-dissent); workers_spd += 3*(1-dissent); ddp_relation += 5*(1-dissent); unemployed -= 0.2 if unemployed >= 4; science_funding += 1
 
 Our research program focuses on medical research to improve the treatment of diseases and public health. [? if change_sex: Some of our medical advancements include new methods for sex change surgery and hormone therapy for transsexual individuals. ?]
+
+@cut_funding
+title: Cut science funding.
+subtitle: +1 budget
+choose-if: science_funding >= 1
+unavailable-subtitle: We have not funded science.
+on-arrival: budget += 1; science -= 1; science_funding -= 1; applied_research -= 0.33; kwg_research -= 0.33; medical_research -= 0.33; economic_growth -= 0.5; new_middle_spd -= 5; workers_spd -= 2; ddp_relation -= 5; unemployed += 0.3
+
+We have cut funding for science. This has a negative effect on our economic growth, and unemployed scientists are less likely to support the SPD.
+
