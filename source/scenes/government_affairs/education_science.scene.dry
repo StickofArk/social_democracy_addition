@@ -149,7 +149,7 @@ go-to: curriculum_minor
 
 Our educational curriculum should be focused on the humanities, including arts, literature, history, and philosophy. This decision feels worthless.
 
-[? if ideology == "regulationist': With diverse architecture, letting everyone live "under the rainbow" seems to be getting easier. ?]
+[? if ideology == "regulationist": With diverse architecture, letting everyone live "under the rainbow" seems to be getting easier. ?]
 
 @vocational_major
 title: Vocational curriculum
@@ -157,7 +157,7 @@ subtitle: Useful technical skills for future careers
 on-arrival: curriculum_timer = 50; major_curriculum = "vocational"; renew_relation += 3*(1-dissent); green_relation += 3*(1-dissent); workers_spd += 4*(1-dissent); rural_spd += 2*(1-dissent); unemployed_spd += 3*(1-dissent); new_middle_spd -= 1; unemployed -= 0.1; education_science += 0.5
 go-to: curriculum_minor
 
-Education should provide a well rounded education that lets people adapt to any circumstance, which is why interdiscplinary degrees get more funding.
+Education should provide a well rounded education that lets people adapt to any circumstance, which is why interdisciplinary degrees get more funding.
 
 [? if ideology == "girondins": And this is how we will expand to the stars. ?]
 
